@@ -1,0 +1,13 @@
+PROMPTEUR WEB 3.0 - version HTML / JavaScript (Mac, iPhone, iPad, PC, Android)
+
+Contenu
+  index.html            le Prompteur complet (un seul fichier, il suffit pour l'utiliser)
+  aide.html             le tutoriel complet (aussi accessible depuis le Prompteur : Mode d'emploi > Tutoriel complet)
+  sw.js, manifest.webmanifest, icon-*.png
+                        facultatifs : utilisation hors connexion et icone sur l'ecran d'accueil
+
+Utilisation locale : double-cliquer sur index.html.
+Publication (GitHub Pages) : mettre tous les fichiers dans un meme dossier du site, par exemple prompteur/.
+iPhone : Safari > Partager > Sur l'ecran d'accueil.
+
+Le JavaScript de index.html est volontairement illisible (protection du code). Licence : voir LICENCE.txt.

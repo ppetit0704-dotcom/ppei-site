@@ -1,0 +1,861 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prompteur – Aide et tutoriel</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<style>
+:root {
+  --fond: #fff9ea;
+  --carte: #ffffff;
+  --texte: #2b1c05;
+  --doux: #66543a;
+  --miel: #d98e00;
+  --miel-fonce: #8a5a00;
+  --miel-clair: #ffe9b0;
+  --trait: #ecd9a8;
+  --code-fond: #fdf1d0;
+  --ecran: #000000;
+  --accord: #ff5a4d;
+  --parole: #ffffff;
+  --ok: #1f6b2f;
+  --alerte: #9a3b00;
+  --alerte-fond: #fff0e0;
+  --ombre: 0 1px 2px rgba(60, 40, 0, .08), 0 6px 18px rgba(60, 40, 0, .06);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --fond: #17120a; --carte: #221a0e; --texte: #f6ead2; --doux: #cdbb98;
+    --miel: #f2b01e; --miel-fonce: #ffd37a; --miel-clair: #3b2c0b; --trait: #43331a;
+    --code-fond: #2d2210; --alerte: #ffb784; --alerte-fond: #3a2412; --ok: #7fe08e;
+    --ombre: none;
+  }
+}
+:root[data-theme="dark"] {
+  --fond: #17120a; --carte: #221a0e; --texte: #f6ead2; --doux: #cdbb98;
+  --miel: #f2b01e; --miel-fonce: #ffd37a; --miel-clair: #3b2c0b; --trait: #43331a;
+  --code-fond: #2d2210; --alerte: #ffb784; --alerte-fond: #3a2412; --ok: #7fe08e;
+  --ombre: none;
+}
+/* Contraste élevé : jaune sur noir, pour une lecture plus facile */
+:root[data-contraste="eleve"] {
+  --fond: #000000; --carte: #000000; --texte: #ffe600; --doux: #ffe600;
+  --miel: #ffe600; --miel-fonce: #ffe600; --miel-clair: #1a1a00; --trait: #ffe600;
+  --code-fond: #1a1a00; --alerte: #ffffff; --alerte-fond: #000000; --ok: #ffffff;
+  --ombre: none;
+}
+:root[data-contraste="eleve"] a { color: #ffffff; }
+:root[data-contraste="eleve"] .carte,
+:root[data-contraste="eleve"] table,
+:root[data-contraste="eleve"] .note { border: 2px solid #ffe600; }
+
+* { box-sizing: border-box; }
+html { font-size: 112.5%; scroll-behavior: smooth; scroll-padding-top: 1rem; }
+body {
+  margin: 0; background: var(--fond); color: var(--texte);
+  font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  line-height: 1.6;
+}
+a { color: var(--miel-fonce); }
+a:focus-visible, button:focus-visible, summary:focus-visible {
+  outline: 3px solid var(--miel); outline-offset: 3px; border-radius: 6px;
+}
+
+/* ---------- En-tête ---------- */
+.entete {
+  background: linear-gradient(135deg, #ffd45e 0%, #f0a500 100%);
+  color: #2b1c05; padding: 1.6rem 1rem 1.4rem;
+}
+:root[data-contraste="eleve"] .entete { background: #000; color: #ffe600; border-bottom: 3px solid #ffe600; }
+.entete-int { max-width: 72rem; margin: 0 auto; display: flex; gap: 1.2rem; align-items: center; flex-wrap: wrap; }
+.entete img { width: 6rem; height: 6rem; flex: none; filter: drop-shadow(0 4px 8px rgba(80,50,0,.35)); }
+.entete h1 { margin: 0; font-size: 2.1rem; line-height: 1.15; }
+.entete p { margin: .25rem 0 0; font-size: 1.05rem; }
+.outils { margin-left: auto; display: flex; gap: .5rem; flex-wrap: wrap; }
+.outils button {
+  font: inherit; font-weight: 700; cursor: pointer; padding: .45rem .8rem; min-height: 2.6rem;
+  border-radius: .6rem; border: 2px solid #2b1c05; background: #fff9ea; color: #2b1c05;
+}
+.outils button:hover { background: #fff; }
+:root[data-contraste="eleve"] .outils button { background: #000; color: #ffe600; border-color: #ffe600; }
+
+/* ---------- Mise en page ---------- */
+.page { max-width: 72rem; margin: 0 auto; padding: 1.2rem 1rem 3rem; display: grid; gap: 1.5rem; grid-template-columns: 1fr; }
+@media (min-width: 62rem) { .page { grid-template-columns: 15rem 1fr; } }
+nav.sommaire { align-self: start; position: sticky; top: 1rem; max-height: calc(100vh - 2rem); overflow-y: auto; background: var(--carte); border: 1px solid var(--trait); border-radius: 1rem; padding: 1rem 1.1rem; box-shadow: var(--ombre); }
+nav.sommaire h2 { margin: 0 0 .5rem; font-size: 1rem; text-transform: uppercase; letter-spacing: .06em; color: var(--doux); }
+nav.sommaire ol { margin: 0; padding-left: 1.3rem; }
+nav.sommaire li { margin: .25rem 0; }
+nav.sommaire ol.sous { list-style: none; padding-left: .9rem; margin: .1rem 0 .4rem; font-size: .88rem; }
+nav.sommaire ol.sous li { margin: .1rem 0; }
+nav.sommaire a { text-decoration: none; }
+nav.sommaire a:hover { text-decoration: underline; }
+@media (max-width: 61.99rem) { nav.sommaire { position: static; } }
+
+main { min-width: 0; }
+section { margin-bottom: 2rem; }
+section > h2 {
+  font-size: 1.6rem; margin: 0 0 .8rem; display: flex; align-items: center; gap: .6rem;
+  padding-bottom: .35rem; border-bottom: 3px solid var(--miel);
+}
+section > h2 .num {
+  display: inline-grid; place-items: center; width: 2.1rem; height: 2.1rem; border-radius: 50%;
+  background: var(--miel); color: #2b1c05; font-size: 1.1rem; flex: none;
+}
+:root[data-contraste="eleve"] section > h2 .num { background: #ffe600; color: #000; }
+h3 { font-size: 1.2rem; margin: 1.3rem 0 .4rem; color: var(--miel-fonce); }
+p { margin: .6rem 0; }
+ul, ol { padding-left: 1.4rem; }
+li { margin: .3rem 0; }
+
+.carte { background: var(--carte); border: 1px solid var(--trait); border-radius: 1rem; padding: 1rem 1.2rem; box-shadow: var(--ombre); }
+.deux { display: grid; gap: 1rem; grid-template-columns: 1fr; }
+@media (min-width: 40rem) { .deux { grid-template-columns: 1fr 1fr; } }
+
+.note { border-left: 6px solid var(--miel); background: var(--miel-clair); border-radius: .4rem .8rem .8rem .4rem; padding: .7rem 1rem; margin: 1rem 0; }
+.note strong:first-child { display: block; }
+.note.attention { border-left-color: var(--alerte); background: var(--alerte-fond); }
+.note.attention strong:first-child { color: var(--alerte); }
+
+kbd {
+  display: inline-block; font: 700 .85em/1 "Segoe UI", system-ui, sans-serif; padding: .25em .55em .3em;
+  border: 2px solid var(--doux); border-bottom-width: 4px; border-radius: .45em; background: var(--carte); color: var(--texte); white-space: nowrap;
+}
+code, pre { font-family: "DejaVu Sans Mono", Consolas, "Courier New", monospace; }
+code { background: var(--code-fond); padding: .1em .4em; border-radius: .3em; font-size: .92em; }
+pre { background: var(--code-fond); border: 1px solid var(--trait); border-radius: .7rem; padding: .8rem 1rem; overflow-x: auto; font-size: .95rem; line-height: 1.5; margin: .8rem 0; }
+
+table { width: 100%; border-collapse: collapse; background: var(--carte); border: 1px solid var(--trait); border-radius: .7rem; overflow: hidden; margin: .8rem 0; font-size: .98rem; }
+th, td { text-align: left; padding: .55rem .75rem; vertical-align: top; border-bottom: 1px solid var(--trait); }
+th { background: var(--miel-clair); font-weight: 700; }
+tr:last-child td { border-bottom: 0; }
+.tableau-defile { overflow-x: auto; }
+
+/* Étapes numérotées */
+ol.etapes { list-style: none; padding: 0; counter-reset: e; display: grid; gap: .8rem; }
+ol.etapes > li { counter-increment: e; background: var(--carte); border: 1px solid var(--trait); border-radius: 1rem; padding: .9rem 1.1rem .9rem 4rem; position: relative; box-shadow: var(--ombre); margin: 0; }
+ol.etapes > li::before {
+  content: counter(e); position: absolute; left: 1rem; top: .8rem; width: 2.2rem; height: 2.2rem; border-radius: 50%;
+  display: grid; place-items: center; background: var(--miel); color: #2b1c05; font-weight: 800; font-size: 1.15rem;
+}
+:root[data-contraste="eleve"] ol.etapes > li::before { background: #ffe600; color: #000; }
+ol.etapes > li strong { display: block; font-size: 1.08rem; }
+
+/* Maquette d'écran du prompteur */
+.maquette { background: var(--ecran); border-radius: 1rem; padding: 1.1rem 1.3rem; border: 3px solid #5a4210; margin: 1rem 0 .3rem; overflow-x: auto; }
+.maquette pre { background: none; border: 0; padding: 0; margin: 0; color: var(--parole); font-weight: 700; font-size: 1.15rem; line-height: 1.45; }
+.maquette .a { color: var(--accord); }
+.maquette .p { color: var(--parole); }
+.legende { font-size: .92rem; color: var(--doux); margin: .2rem 0 1rem; }
+.pastille { display: inline-block; width: .9em; height: .9em; border-radius: 50%; vertical-align: -.1em; margin-right: .25em; border: 1px solid #888; }
+
+details { background: var(--carte); border: 1px solid var(--trait); border-radius: .8rem; padding: .2rem 1rem; margin: .6rem 0; box-shadow: var(--ombre); }
+summary { cursor: pointer; font-weight: 700; padding: .6rem 0; }
+details[open] summary { border-bottom: 1px solid var(--trait); margin-bottom: .5rem; }
+
+footer { text-align: center; color: var(--doux); padding: 1.5rem 1rem 2.5rem; border-top: 1px solid var(--trait); max-width: 72rem; margin: 0 auto; font-size: .95rem; }
+
+@media print {
+  .outils, nav.sommaire { display: none; }
+  .entete { background: none; color: #000; border-bottom: 2px solid #000; }
+  body { background: #fff; color: #000; font-size: 11pt; }
+  .page { display: block; }
+  .carte, table, details, ol.etapes > li, .note { box-shadow: none; break-inside: avoid; }
+  details { display: block; } details > * { display: block; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+
+<header class="entete">
+  <div class="entete-int">
+    <img data-logo src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt="Logo du Prompteur : une abeille sur des alvéoles de miel">
+    <div>
+      <h1>Prompteur</h1>
+      <p>Aide et tutoriel – lire paroles, accords et partitions en défilement automatique</p>
+    </div>
+    <div class="outils" role="group" aria-label="Confort de lecture">
+      <button type="button" id="plus" aria-label="Agrandir le texte">A+</button>
+      <button type="button" id="moins" aria-label="Réduire le texte">A−</button>
+      <button type="button" id="contraste" aria-pressed="false">Contraste</button>
+    </div>
+  </div>
+</header>
+
+<div class="page">
+
+<nav class="sommaire" aria-label="Sommaire">
+  <h2>Sommaire</h2>
+  <ol>
+    <li><a href="#presentation">À quoi ça sert</a></li>
+    <li><a href="#installation">Installation</a></li>
+    <li><a href="#demarrage">Démarrage rapide</a></li>
+    <li><a href="#preparer">Préparer son texte</a>
+      <ol class="sous">
+        <li><a href="#preparer-alterner-deux-couleurs">Alterner deux couleurs</a></li>
+        <li><a href="#preparer-garder-les-accords-bien-alignes">Garder les accords bien alignés</a></li>
+        <li><a href="#preparer-plusieurs-morceaux-dans-un-meme-fichier-">Plusieurs morceaux dans un même fichier (programme)</a></li>
+        <li><a href="#preparer-titre-artiste-et-schemas-d-accords">Titre, artiste et schémas d'accords</a></li>
+        <li><a href="#preparer-rythme-et-sens-du-gratte">Rythme, tempo et sens du gratté</a></li>
+        <li><a href="#preparer-capodastre">Capodastre (capo)</a></li>
+        <li><a href="#preparer-intro-sonore">Intro sonore : entendre le départ</a></li>
+        <li><a href="#preparer-intro-arpege">Intro en arpège</a></li>
+        <li><a href="#preparer-editer-le-texte">Éditer le texte dans le Prompteur</a></li>
+        <li><a href="#preparer-lien-vers-l-original">Lien vers l'original (vidéo)</a></li>
+        <li><a href="#preparer-schema-inconnu-ecrire-soi-meme-le-doigte">Schéma « inconnu » : écrire soi-même le doigté d'un accord</a></li>
+        <li><a href="#preparer-transposer-un-morceau">Transposer un morceau</a></li>
+        <li><a href="#preparer-impression-pdf">Imprimer en PDF</a></li>
+        <li><a href="#preparer-fichiers-word">Fichiers Word</a></li>
+      </ol>
+    </li>
+    <li><a href="#reglages">Les réglages</a></li>
+    <li><a href="#entete">Réglages dans le fichier</a>
+      <ol class="sous">
+        <li><a href="#entete-enregistrer-les-reglages-sans-les-ecrire">Enregistrer les réglages sans les écrire à la main</a></li>
+      </ol>
+    </li>
+    <li><a href="#lecture">Pendant la lecture</a>
+      <ol class="sous">
+        <li><a href="#lecture-sur-pc-clavier">Sur PC (clavier)</a></li>
+        <li><a href="#lecture-sur-android-toucher">Sur Android (toucher)</a></li>
+        <li><a href="#lecture-sur-mac-pc-ou-iphone-version-web">Sur Mac, PC ou iPhone (version web)</a></li>
+      </ol>
+    </li>
+    <li><a href="#pedale">Pédale Bluetooth</a>
+      <ol class="sous">
+        <li><a href="#pedale-choisir-la-pedale">Choisir la pédale</a></li>
+        <li><a href="#pedale-la-connecter">La connecter</a></li>
+        <li><a href="#pedale-ce-que-fait-chaque-touche">Ce que fait chaque touche</a></li>
+      </ol>
+    </li>
+    <li><a href="#confort">Conseils de confort</a></li>
+    <li><a href="#depannage">En cas de souci</a></li>
+    <li><a href="#apropos">À propos</a></li>
+  </ol>
+</nav>
+
+<main>
+
+<!-- ============================================================ -->
+<section id="presentation">
+  <h2><span class="num">1</span> À quoi ça sert</h2>
+  <p>Le <strong>Prompteur</strong> fait défiler un texte en grands caractères, tout seul, à la vitesse que vous choisissez. Il est pensé pour les musiciens et les chanteurs : <strong>paroles, accords, partitions écrites en texte</strong>. Plus besoin de tourner les pages ni d'écrire en gros caractères sur papier.</p>
+  <div class="deux">
+    <div class="carte">
+      <h3 style="margin-top:0">Version PC (Windows)</h3>
+      <p>Plein écran sur l'ordinateur ou une tablette Windows. Se pilote au clavier ou avec une pédale Bluetooth.</p>
+    </div>
+    <div class="carte">
+      <h3 style="margin-top:0">Version Android</h3>
+      <p>Pour smartphone, posé à l'horizontale sur le pupitre. Se pilote au toucher ou avec une pédale Bluetooth.</p>
+    </div>
+    <div class="carte" style="grid-column:1/-1">
+      <h3 style="margin-top:0">Version web (Mac, iPhone, iPad, tout navigateur)</h3>
+      <p>Une simple page web : rien à installer. Elle fonctionne dans Safari, Chrome, Edge ou Firefox, sur Mac, iPhone, iPad, Windows et Android. Elle se pilote au clavier, au toucher ou avec une pédale Bluetooth, et tout reste sur votre appareil.</p>
+    </div>
+  </div>
+  <div class="note">
+    <strong>La version web est la version à jour</strong>
+    Toutes les nouveautés (capo, tempo, intro sonore et arpège, PDF gros caractères…) arrivent d'abord, et désormais seulement, dans la version web. Les versions PC (2.7) et Android (2.7.0) restent utilisables telles quelles, mais ne reçoivent plus de nouveautés : certaines fonctions décrites dans cette aide n'y existent pas (l'intro sonore, par exemple).
+  </div>
+  <p>Ce qu'il sait faire :</p>
+  <ul>
+    <li>ouvrir un fichier texte (<code>.txt</code>, <code>.md</code>) ou un document Word (<code>.docx</code>) ;</li>
+    <li>régler la <strong>taille des caractères</strong>, la <strong>vitesse</strong> ou la <strong>durée totale</strong> du morceau ;</li>
+    <li>afficher les lignes <strong>en alternant deux couleurs</strong> (par exemple les accords en rouge et les paroles en blanc) ;</li>
+    <li><strong>mémoriser les réglages de chaque morceau</strong> dans le fichier lui-même ;</li>
+    <li>enchaîner <strong>plusieurs morceaux</strong> dans un même fichier (un programme de spectacle) ;</li>
+    <li>afficher le <strong>titre</strong> du morceau et les <strong>schémas des accords</strong> de guitare ;</li>
+    <li><strong>transposer</strong> les accords dans une autre tonalité, sans toucher aux paroles ;</li>
+    <li>indiquer le <strong>tempo</strong> (BPM), le <strong>rythme</strong> et le sens du gratté, et <strong>jouer l'intro</strong> du morceau (grattée ou en arpège) avec une guitare synthétique ;</li>
+    <li>ouvrir d'un geste le <strong>lien vers la version originale</strong> (vidéo) pour répéter ;</li>
+    <li>enregistrer le morceau en <strong>PDF</strong> (A4 noir et blanc), y compris en <strong>gros caractères</strong> ;</li>
+    <li>garder l'écran allumé pendant la lecture, et se laisser piloter par une pédale Bluetooth.</li>
+  </ul>
+</section>
+
+<!-- ============================================================ -->
+<section id="installation">
+  <h2><span class="num">2</span> Installation</h2>
+  <div class="deux">
+    <div class="carte">
+      <h3 style="margin-top:0">Sur Windows</h3>
+      <ol>
+        <li>Lancez le fichier <code>Installer_Prompteur_….exe</code>.</li>
+        <li>Suivez l'assistant (en français). Aucun droit d'administrateur n'est nécessaire.</li>
+        <li>Une icône <strong>Prompteur</strong> apparaît dans le menu Démarrer, et sur le Bureau si vous avez coché la case.</li>
+      </ol>
+      <p>Vous pouvez aussi utiliser directement le fichier <code>Prompteur.exe</code> : il fonctionne seul, sans installation.</p>
+    </div>
+    <div class="carte">
+      <h3 style="margin-top:0">Sur Android</h3>
+      <ol>
+        <li>Copiez le fichier <code>.apk</code> sur le téléphone.</li>
+        <li>Ouvrez-le depuis le gestionnaire de fichiers.</li>
+        <li>Si Android le demande, autorisez l'installation depuis cette source.</li>
+      </ol>
+    </div>
+  </div>
+  <div class="carte" style="margin-top:1rem">
+    <h3 style="margin-top:0">Version web : sur Mac, iPhone, iPad (et tout navigateur)</h3>
+    <ol>
+      <li>Ouvrez le lien de la page du Prompteur (donné par son auteur) dans <strong>Safari</strong> ou un autre navigateur.</li>
+      <li>Sur <strong>iPhone / iPad</strong> : touchez le bouton <em>Partager</em> (le carré avec une flèche), puis <em>Sur l'écran d'accueil</em>. Le Prompteur s'ouvre alors comme une application, sans barre d'adresse, et fonctionne aussi <strong>hors connexion</strong> après une première visite.</li>
+      <li>Sur <strong>Mac</strong> ou <strong>PC</strong> : gardez la page en favori, ou, avec le fichier <code>index.html</code> téléchargé, ouvrez-le par un double-clic.</li>
+    </ol>
+    <p>Aucune installation, aucun compte : vos textes ne quittent jamais votre appareil.</p>
+  </div>
+  <div class="note attention">
+    <strong>Avertissement de Windows à l'installation</strong>
+    Windows peut afficher « Windows a protégé votre ordinateur », car le programme n'est pas signé numériquement. Cliquez sur <em>Informations complémentaires</em>, puis sur <em>Exécuter quand même</em>. Un antivirus peut aussi réagir de la même façon : c'est sans danger pour ce programme, distribué gratuitement par son auteur.
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<section id="demarrage">
+  <h2><span class="num">3</span> Démarrage rapide</h2>
+  <ol class="etapes">
+    <li><strong>Ouvrez votre texte</strong>
+      Touchez ou cliquez sur <em>Ouvrir un texte</em> et choisissez votre fichier (<code>.txt</code>, <code>.md</code> ou <code>.docx</code>). Dans la version web, vous pouvez aussi <em>Coller un texte</em> ou, sur ordinateur, faire glisser le fichier sur la page.</li>
+    <li><strong>Réglez la taille et la vitesse</strong>
+      Ajustez les curseurs. Vous pouvez aussi indiquer une <em>durée totale en minutes</em> : la vitesse est alors calculée pour finir à temps.</li>
+    <li><strong>Choisissez les couleurs</strong>
+      Un thème (blanc sur noir, jaune sur noir, noir sur blanc), et si vous le souhaitez l'alternance de deux couleurs pour les accords et les paroles.</li>
+    <li><strong>Lancez</strong>
+      <em>Lancer le prompteur</em> sur PC et sur le web, <em>Lancer</em> sur Android (le téléphone passe en paysage). Le texte défile. Sur iPhone (version web), tournez vous-même le téléphone à l'horizontale.</li>
+    <li><strong>Pilotez et quittez</strong>
+      Pause, vitesse, taille : voir <a href="#lecture">Pendant la lecture</a>. Sur PC et sur le web, la touche <kbd>Échap</kbd> quitte (ou la croix ✕ sur écran tactile) ; sur Android, le bouton retour ou la croix.</li>
+  </ol>
+</section>
+
+<!-- ============================================================ -->
+<section id="preparer">
+  <h2><span class="num">4</span> Préparer son texte</h2>
+  <p>Un texte simple suffit : une ligne par ligne affichée. Pour les chansons, écrivez <strong>une ligne d'accords, puis la ligne de paroles</strong> correspondante, et ainsi de suite.</p>
+<pre>Am            F
+Quand la nuit tombe sur la ville
+C             G
+Je pense encore à toi
+
+Dm            G
+Et le temps passe doucement</pre>
+
+  <h3 id="preparer-alterner-deux-couleurs">Alterner deux couleurs</h3>
+  <p>Avec l'option <em>Alterner deux couleurs</em>, la première ligne s'affiche dans la couleur 1, la deuxième dans la couleur 2, la troisième dans la couleur 1, etc. Voici ce que donne le texte ci-dessus :</p>
+  <div class="maquette" role="img" aria-label="Exemple d'affichage : lignes d'accords en rouge et lignes de paroles en blanc sur fond noir"><pre><span class="a">Am            F</span>
+<span class="p">Quand la nuit tombe sur la ville</span>
+<span class="a">C             G</span>
+<span class="p">Je pense encore à toi</span>
+
+<span class="a">Dm            G</span>
+<span class="p">Et le temps passe doucement</span></pre></div>
+  <p class="legende"><span class="pastille" style="background:#ff5a4d"></span>lignes d'accords (couleur 1) &nbsp;&nbsp; <span class="pastille" style="background:#fff"></span>lignes de paroles (couleur 2)</p>
+
+  <div class="note">
+    <strong>Une ligne vide recommence un nouveau bloc</strong>
+    Après une ligne vide, l'alternance repart de la couleur 1. Ainsi, une ligne en trop dans un couplet ne décale pas les couleurs de tout le reste du morceau.
+  </div>
+
+  <h3 id="preparer-garder-les-accords-bien-alignes">Garder les accords bien alignés</h3>
+  <ul>
+    <li>Décalez les accords avec des <strong>espaces</strong> (pas avec des tabulations).</li>
+    <li>Gardez la police <strong>« Chasse fixe »</strong> : toutes les lettres y ont la même largeur, donc chaque accord reste au-dessus de la bonne syllabe.</li>
+    <li>Si une ligne est trop longue pour l'écran, elle passe à la ligne suivante et l'alignement est perdu : réduisez alors un peu la taille.</li>
+  </ul>
+
+  <h3 id="preparer-plusieurs-morceaux-dans-un-meme-fichier-">Plusieurs morceaux dans un même fichier (programme)</h3>
+  <p>Pour un spectacle complet, mettez tous les morceaux dans <strong>un seul fichier</strong> : chaque morceau commence par ses propres lignes d'en-tête (<code>@titre=…</code>, <code>@vitesse=…</code>…), suivies de ses accords et paroles.</p>
+  <pre class="exemple">@titre=Premier morceau
+@vitesse=45
+Am            F
+Quand la nuit tombe sur la ville
+
+@titre=Deuxième morceau
+@vitesse=60
+Em        D
+Le soleil se lève sur la mer</pre>
+  <ul>
+    <li>Le prompteur <strong>s'arrête à la fin de chaque morceau</strong> ; un appui sur la pédale (ou <kbd>Espace</kbd>, ou un toucher) affiche le suivant, en pause.</li>
+    <li>Touches : <kbd>N</kbd> morceau suivant, <kbd>P</kbd> précédent, <kbd>L</kbd> liste des morceaux (flèches haut / bas puis Entrée). Sur écran tactile : boutons de la barre de commandes.</li>
+    <li>Avant de lancer, la liste <em>Morceau (programme)</em> permet de choisir par lequel commencer.</li>
+    <li>Les réglages d'affichage du premier en-tête (taille, thème, couleurs…) servent de valeurs par défaut aux autres morceaux ; titre, accords, durée et tonalité sont propres à chaque morceau.</li>
+  </ul>
+
+  <h3 id="preparer-titre-artiste-et-schemas-d-accords">Titre, artiste et schémas d'accords</h3>
+  <ul>
+    <li><strong>Titre et artiste</strong> : cases « Titre » et « Artiste », ou lignes <code>@titre=Hôtel California</code> et <code>@artiste=Eagles</code>. Le nom du morceau s'affiche en grand avant le texte ; la lecture démarre alors en pause.</li>
+    <li><strong>Schémas d'accords</strong> (guitare) : dans la case « Accords », écrivez par exemple <code>Am, C, G, F</code> ; ou <code>auto</code> pour que le prompteur repère les accords du texte. Leurs schémas s'affichent avant les paroles.</li>
+    <li><strong>Accord introuvable ?</strong> Voir juste en dessous : le schéma indique « (schéma inconnu) » et vous pouvez écrire le doigté vous-même.</li>
+  </ul>
+
+  <h3 id="preparer-rythme-et-sens-du-gratte">Rythme, tempo et sens du gratté</h3>
+  <p>Pour un accompagnement à la guitare, vous pouvez afficher la <strong>signature rythmique</strong> et le <strong>sens du gratté</strong> avant les paroles.</p>
+  <ul>
+    <li><strong>Dans les réglages</strong> : case « Rythme ».</li>
+    <li><strong>Dans le fichier</strong> : <code>@rythme=4/4 |BBHB| |BHHB|</code></li>
+  </ul>
+  <p>Les lettres :</p>
+  <ul>
+    <li><code>B</code> = coup vers le <strong>bas</strong> (affiché ↓) ;</li>
+    <li><code>H</code> = coup vers le <strong>haut</strong> (affiché ↑) ;</li>
+    <li><code>-</code> = temps <strong>sans coup</strong> (silence) ;</li>
+    <li><code>x</code> = corde <strong>étouffée</strong> (coup mort).</li>
+  </ul>
+  <p>Chaque groupe entre barres <code>|…|</code> est une mesure. Le résultat à l'écran, sous le titre :</p>
+  <pre class="exemple">4/4    ↓ ↓ ↑ ↓   |   ↓ ↑ ↑ ↓</pre>
+  <ul>
+    <li>Écritures acceptées aussi : sans barres (<code>4/4 BBHB BHHB</code>, chaque groupe séparé par un espace est une mesure), avec des flèches (<code>↓ ↓ ↑ ↓</code>), en minuscules.</li>
+    <li>On peut ne mettre que la signature (<code>@rythme=6/8</code>) ou que le motif (<code>@rythme=|BBHB|</code>).</li>
+    <li>Le rythme est propre à chaque morceau d'un programme et n'est pas modifié par la transposition. Un morceau qui en a un démarre en pause.</li>
+    <li>Un symbole inconnu invalide la mesure qui le contient : elle n'est pas affichée.</li>
+    <li><strong>Tempo</strong> : la case « Tempo en BPM » (ou la ligne <code>@tempo=96</code>) affiche « Tempo : 96 BPM » juste au-dessus du rythme, et l'ajoute dans l'encadré du PDF. Valeurs acceptées de 20 à 300 ; on peut écrire <code>@tempo=96 bpm</code>. Comme le rythme, il est propre à chaque morceau.</li>
+  </ul>
+
+  <h3 id="preparer-capodastre">Capodastre (capo)</h3>
+  <p>Si vous jouez avec un capodastre, indiquez la <strong>case où il est posé</strong> : la case « Capo » de l'écran de réglages, ou la ligne d'en-tête :</p>
+  <pre>@capo=2</pre>
+  <p>On peut aussi écrire <code>@capot=</code> ou <code>@capodastre=</code> ; « case 2 » est accepté. Valeurs de 1 à 12 ; sans capo, ne mettez rien.</p>
+  <ul>
+    <li><strong>Les accords du fichier sont ceux que vous jouez</strong> (les formes de la main, comme si le capo était le sillet). Le capo n'est donc pas une transposition : il ne change rien aux accords écrits, il indique seulement que le son réel est plus aigu.</li>
+    <li><strong>À l'écran et dans le PDF</strong> : « Capo : case 2 », avec « sonne en Bm » quand la tonalité est connue (tonalité d'origine et, si vous transposez, « Jouer en »). Exemple : accords en <em>Am</em>, capo case 2 : le morceau sonne en Si mineur.</li>
+    <li><strong>Intro sonore</strong> : elle est jouée plus aiguë du nombre de cases du capo, comme la guitare réelle.</li>
+    <li>Comme le tempo et le rythme, le capo est <strong>propre à chaque morceau</strong> d'un programme.</li>
+  </ul>
+
+  <h3 id="preparer-intro-sonore">Intro sonore : entendre le départ</h3>
+  <p>Pour donner le <strong>tempo, la tonalité et le sens du gratté</strong> avant de démarrer, le prompteur peut jouer l'intro d'un morceau avec une guitare synthétique (aucun fichier son : tout est fabriqué par le navigateur).</p>
+  <p><strong>Marquer l'intro dans le texte</strong> : écrivez une ligne qui commence par <code>[intro]</code>, suivie des accords :</p>
+  <pre>[intro] Am F C G</pre>
+  <p>On peut aussi mettre <code>[intro]</code> seul sur une ligne, avec la ligne d'accords juste en dessous. La ligne reste affichée comme n'importe quelle ligne d'accords.</p>
+  <ul>
+    <li><strong>Chaque accord vaut une mesure.</strong></li>
+    <li><strong>Avec un rythme</strong> (<code>@rythme=4/4 |BBHB| |BHHB|</code>) : l'intro est grattée selon le motif, au tempo indiqué (<code>@tempo=</code>, 90 BPM si absent). B descend de la corde grave à l'aiguë, H remonte plus doucement sur les cordes aiguës, x est un accord étouffé, - un silence. Si le rythme a plusieurs mesures, elles alternent d'un accord à l'autre.</li>
+    <li><strong>Sans rythme</strong> : une <strong>ronde</strong> par accord, c'est-à-dire un seul coup tenu pendant toute la mesure (4 temps, ou la durée de la signature si elle est donnée).</li>
+    <li><strong>Transposition</strong> : l'intro est jouée dans la tonalité choisie (« Jouer en »), puisque ce sont les accords de la ligne qui sont transposés.</li>
+    <li>Un accord dont le schéma est « inconnu » est sauté (une mesure de silence) ; le nom est signalé à l'écran.</li>
+  </ul>
+  <p><strong>Lancer l'intro</strong> :</p>
+  <ul>
+    <li><strong>Écran d'accueil</strong> : bouton « ♫ Écouter l'intro » (grisé tant que le texte n'a pas de ligne <code>[intro]</code>).</li>
+    <li><strong>Pendant la lecture</strong> : touche <kbd>J</kbd> ou bouton <strong>♫</strong> de la barre de commandes (il n'apparaît que si le morceau a une intro). Le défilement se met en pause, et l'accord en cours s'affiche entre crochets. Appuyer à nouveau arrête l'intro.</li>
+  </ul>
+  <p><em>Le son est celui d'une guitare synthétique : il sert à caler le tempo et le feeling, pas à remplacer une vraie guitare. Sur iPhone, pensez à désactiver le mode silencieux.</em></p>
+
+  <h3 id="preparer-intro-arpege">Intro en arpège : jouer les notes une à une</h3>
+  <p>Quand l'intro n'est pas un accord gratté mais un <strong>arpège</strong> (les cordes jouées l'une après l'autre), écrivez une ligne <code>[intro-arpège]</code> (ou <code>[intro-arpege]</code>) avec, pour chaque accord, le <strong>numéro des cordes</strong> à jouer, dans l'ordre :</p>
+  <pre>[intro-arpège] Bm[4,2,3,1] F#7[5,3,4,2]</pre>
+  <ul>
+    <li><strong>Numéros de corde</strong> : 6 = mi grave (la plus épaisse), 1 = mi aigu (la plus fine). La <strong>case</strong> est celle de l'accord tenu : pas besoin de l'écrire, puisque la main est placée comme pour l'accord (le schéma affiché pour cet accord sert de référence).</li>
+    <li><strong>Case explicite</strong> (facultatif) : <code>3-0</code> = corde 3 à vide, <code>4-5</code> = corde 4, case 5. Elle l'emporte sur la case de l'accord ; utile pour une note qui n'est pas dans l'accord. On peut mélanger : <code>Am[5,3-0,2,1]</code>.</li>
+    <li><strong>Accord sans crochets</strong> (<code>Em</code>) : toutes ses cordes jouées, de la grave à l'aiguë.</li>
+    <li><strong>Rythme dans la mesure</strong> : un accord = une mesure ; ses notes sont réparties à égalité (quatre notes en 4/4 = une par temps, huit notes = des croches) et continuent de résonner ensemble. La signature vient de <code>@rythme=</code> (4/4 par défaut), le tempo de <code>@tempo=</code> ; les motifs B/H ne servent pas ici.</li>
+    <li><strong>À l'écran et dans le PDF</strong>, la ligne n'affiche que les accords (<code>[intro-arpège] Bm F#7</code>) : les chiffres restent cachés dans le texte du fichier.</li>
+    <li><strong>Transposition</strong> : les accords sont transposés et le schéma recalculé pour le nouvel accord ; les mêmes numéros de corde sont rejoués sur la nouvelle forme. Une corde étouffée dans l'accord (croix sur le schéma) est sautée et signalée à l'écran.</li>
+    <li>Si un morceau a les deux lignes <code>[intro]</code> et <code>[intro-arpège]</code>, elles sont jouées l'une après l'autre, dans l'ordre du texte. Même bouton <strong>♫</strong> / touche <kbd>J</kbd>.</li>
+  </ul>
+
+  <h4>Arpège « déplacé sur le manche » : la forme complète</h4>
+  <p>Pour un arpège joué plus haut sur le manche (par exemple l'intro d'<em>Hotel California</em>), ou parcouru de l'aigu vers le grave, décrivez la <strong>forme</strong> entre crochets : une frette de départ, un sens, puis <strong>six valeurs</strong>, une par corde, de la corde 6 (mi grave) à la corde 1 (mi aigu), séparées par des points-virgules.</p>
+  <pre>[intro-arpège] Bm[fr:10;S:U;x;x;x;2;3;1] F#[fr:9;S:U;x;x;x;3;3;1] A[fr:9;S:U;x;x;x;1;2;1]</pre>
+  <ul>
+    <li><code>fr:10</code> : numéro de la frette de départ (1 à 24 ; 1 par défaut). Dans la forme, <code>1</code> = case <code>fr</code>, <code>2</code> = case <code>fr</code>+1, etc.</li>
+    <li><code>x</code> = corde non jouée ; <code>0</code> = corde à vide (même si <code>fr</code> est élevé).</li>
+    <li><code>S:</code> = sens : <code>U</code> (up) commence par la corde la plus aiguë, <code>D</code> (down, par défaut) par la plus grave, <code>UD</code> fait l'aller-retour aigu → grave → aigu, <code>DU</code> grave → aigu → grave (la note extrême n'est pas rejouée deux fois).</li>
+    <li><code>R:2</code> = nombre de répétitions du motif dans la mesure (1 à 8). Les notes restent réparties à égalité sur la mesure.</li>
+    <li>Les espaces et la casse sont ignorés (<code>fr :10 ;S :U</code> fonctionne aussi). Les écritures précédentes (<code>Bm[4,2,3,1]</code>, <code>3-0</code>) restent valables.</li>
+    <li><strong>Transposition</strong> : la forme entière est décalée du même nombre de demi-tons (repli d'une octave si elle sortirait du manche). Le <strong>capo</strong> s'ajoute à la hauteur au moment de jouer.</li>
+    <li>Une forme mal écrite (nombre de valeurs différent de six, mot-clé inconnu…) est signalée « forme illisible » à l'écran et l'accord est alors arpégé de façon simple.</li>
+  </ul>
+  <p>Les cases au-delà de 9 s'écrivent sans difficulté : dans un doigté personnalisé (<code>@accord_Bm=x;x;x;11;12;10</code>, séparateur <code>;</code>, jusqu'à la case 24) comme dans la forme ci-dessus.</p>
+
+  <h3 id="preparer-editer-le-texte">Éditer le texte dans le Prompteur (version web 3.0)</h3>
+  <p>Plus besoin d'un éditeur externe pour une retouche : le bouton <strong>✎ Éditer le texte</strong> (écran d'accueil) ouvre le texte du fichier dans une grande zone de saisie, avec la police à chasse fixe et sans retour à la ligne automatique, pour que les accords restent alignés au-dessus des paroles.</p>
+  <ul>
+    <li><strong>Ce que l'on voit</strong> : le fichier tel qu'il a été ouvert, en-têtes <code>@…=</code> compris (pour un programme de plusieurs morceaux : tout le fichier). Si vous avez modifié des réglages à l'écran depuis l'ouverture (tempo, capo, vitesse…), ils sont intégrés en tête du texte affiché. Sans fichier ouvert, la zone est vide : c'est un <strong>nouveau texte</strong> à taper ou à coller.</li>
+    <li><strong>Appliquer</strong> (ou <kbd>Ctrl</kbd>+<kbd>Entrée</kbd>) : le Prompteur relit le texte modifié (en-têtes, accords, intro…) et il est prêt à être lancé. Rien n'est écrit sur l'appareil à ce stade.</li>
+    <li><strong>Enregistrer</strong> (ou <kbd>Ctrl</kbd>+<kbd>S</kbd>) : sur <strong>Chrome et Edge</strong> (PC, Android), le navigateur demande une fois où enregistrer ; choisissez votre fichier d'origine pour le remplacer, les enregistrements suivants le mettent à jour directement. Sur <strong>iPhone, iPad et Safari</strong>, l'enregistrement télécharge un nouveau fichier <code>.txt</code> : il faut ensuite remplacer l'ancien à la main.</li>
+    <li><strong>Annuler</strong> : ferme sans rien changer (une confirmation est demandée si vous avez tapé quelque chose). <kbd>Échap</kbd> et le clic à côté de la fenêtre ne ferment pas l'éditeur, pour ne pas perdre votre saisie par accident.</li>
+    <li>La touche <kbd>Tab</kbd> insère quatre espaces, pratique pour décaler un accord.</li>
+  </ul>
+  <div class="note"><strong>Conseil</strong> : l'éditeur est fait pour les retouches (un accord, un tempo, une ligne d'intro). Pour saisir une chanson entière, un éditeur de bureau reste plus confortable.</div>
+
+  <h3 id="preparer-lien-vers-l-original">Lien vers l'original (vidéo)</h3>
+  <p>Pour répéter un morceau, vous pouvez associer à chaque chanson le <strong>lien de sa version originale</strong> (YouTube, site de l'INA, Deezer…).</p>
+  <ul>
+    <li><strong>Dans les réglages</strong> : case « Lien vers l'original », où l'on colle l'adresse de la page.</li>
+    <li><strong>Version web : bouton « ▶ Chercher sur YouTube »</strong> à côté de la case. Il ouvre YouTube dans un nouvel onglet, déjà lancé sur une recherche avec le titre et l'artiste ; il suffit de copier l'adresse de la vidéo (barre d'adresse) et de la coller dans la case. Quand la case contient un lien, le bouton devient « ▶ Ouvrir le lien » et permet de vérifier la vidéo.</li>
+    <li><strong>Dans le fichier</strong> : <code>@lien=https://www.youtube.com/watch?v=1hMkGTlhgVI</code> (accepté aussi : <code>@video=</code>). Vous pouvez coller tel quel un lien au format <code>[Titre](https://…)</code> : seule l'adresse est gardée.</li>
+    <li>Seules les adresses commençant par <code>http://</code> ou <code>https://</code> sont acceptées.</li>
+    <li>Chaque morceau d'un programme a son propre lien ; il n'est pas repris d'un morceau à l'autre.</li>
+  </ul>
+  <p><strong>Pendant la lecture :</strong></p>
+  <ul>
+    <li><strong>PC et web (clavier)</strong> : touche <kbd>E</kbd> ; le lien s'ouvre dans le navigateur et le défilement se met en pause.</li>
+    <li><strong>Web sur écran tactile et Android</strong> : bouton <strong>♪</strong> de la barre de commandes (visible en pause). Sur Android, le lien s'ouvre dans l'application YouTube si elle est installée.</li>
+    <li>Un morceau qui a un lien démarre en pause, avec le rappel « E : écouter l'original » (PC et web).</li>
+  </ul>
+  <div class="note">
+    <strong>À savoir</strong> : le lien ouvre une autre application ou un autre onglet, et le Prompteur n'est plus au premier plan. C'est donc un outil de <strong>répétition</strong> ; sur scène, évitez d'y toucher. Il faut une connexion Internet pour la vidéo.
+  </div>
+
+  <h3 id="preparer-schema-inconnu-ecrire-soi-meme-le-doigte">Schéma « inconnu » : écrire soi-même le doigté d'un accord</h3>
+  <p>Le Prompteur dessine seul les accords courants (majeurs, mineurs, 7, maj7, m7, sus, add9, 6, dim, aug… avec ou sans basse, par exemple <code>G/B</code>). Pour un accord plus rare, il écrit à la place du schéma : <strong>(schéma inconnu)</strong>. Les accords du texte restent affichés normalement : seul le dessin manque.</p>
+  <p>Pour le remplacer, indiquez le doigté en <strong>six valeurs, de la corde la plus grave (Mi grave) à la plus aiguë (Mi aigu)</strong> :</p>
+  <ul>
+    <li><code>x</code> = corde non jouée (muette) ;</li>
+    <li><code>0</code> = corde à vide ;</li>
+    <li>un chiffre = numéro de la case à appuyer (1, 2, 3…).</li>
+  </ul>
+  <p><strong>Deux façons de l'écrire :</strong></p>
+  <ul>
+    <li><strong>Dans la case « Accords »</strong>, en mettant le doigté entre parenthèses juste après le nom : <code>Am, C, A7sus4(x02030), F</code></li>
+    <li><strong>Dans l'en-tête du fichier</strong>, une ligne par accord : <code>@accord_A7sus4=x02030</code></li>
+  </ul>
+  <pre class="exemple">@accords=Am, C, A7sus4(x02030), Fmaj7(xx3210)
+@accord_Bm7b5=x2323x</pre>
+  <p>Exemples de doigtés : <code>x02030</code> = A7sus4 · <code>xx3210</code> = Fmaj7 · <code>320003</code> = G.</p>
+  <ul>
+    <li>Si une case dépasse 9, séparez les valeurs par des virgules ou des tirets : <code>x-10-12-12-12-10</code>.</li>
+    <li>Il faut toujours <strong>exactement six valeurs</strong>. Sinon, le doigté est ignoré et le schéma reste « inconnu ».</li>
+    <li>Le doigté que vous écrivez est prioritaire sur le dessin automatique : vous pouvez aussi corriger un accord que le Prompteur dessine autrement que vous.</li>
+    <li>Si le morceau est <strong>transposé</strong>, les doigtés personnalisés sont abandonnés (ils ne correspondent plus aux nouveaux accords) ; le Prompteur recalcule alors les schémas.</li>
+    <li>Sur le web, « Réglages du fichier » (touche <kbd>S</kbd>) conserve ces lignes <code>@accord_…</code> dans la copie téléchargée.</li>
+  </ul>
+
+  <h3 id="preparer-transposer-un-morceau">Transposer un morceau</h3>
+  <p>Indiquez la <strong>tonalité d'origine</strong> du morceau (par exemple <code>Am</code>), puis choisissez la tonalité à jouer dans la liste <strong>« Jouer en »</strong>. Toutes les lignes d'accords sont transposées ; les lignes de paroles ne sont jamais modifiées, et chaque accord reste à sa place au-dessus de sa syllabe.</p>
+  <ul>
+    <li>Les altérations suivent la tonalité visée (Eb plutôt que D#, F# plutôt que Gb).</li>
+    <li>Sans tonalité d'origine, la liste propose des décalages en demi-tons (de −5 à +6).</li>
+    <li>Une ligne est une ligne d'accords si elle ne contient que des accords, avec éventuellement des barres <code>|</code>, <code>(x2)</code> ou une étiquette en début de ligne (<code>Intro :</code>).</li>
+    <li>Les schémas d'accords suivent la transposition ; les doigtés personnalisés non : les schémas sont alors recalculés.</li>
+    <li>Dans le fichier : <code>@tonalite=Am</code> puis <code>@transposer=Cm</code> (ou <code>@transposer=+3</code>). Chaque morceau d'un programme a les siennes.</li>
+  </ul>
+
+  <h3 id="preparer-impression-pdf">Imprimer en PDF (partition à garder ou à imprimer)</h3>
+  <p>Le Prompteur peut enregistrer le morceau sous forme de <strong>feuille A4 en noir et blanc</strong>, à ranger dans l'appareil, envoyer à un collègue ou imprimer. Rien n'est envoyé sur Internet.</p>
+  <ul>
+    <li><strong>PC</strong> : bouton « Enregistrer en PDF… » (ou menu Fichier), ou touche <kbd>I</kbd> pendant la lecture. Pour le PDF gros caractères : bouton « PDF gros caractères… » ou touche <kbd>G</kbd>.</li>
+    <li><strong>Web</strong> : bouton « Enregistrer en PDF », <kbd>I</kbd> au clavier, ou bouton <strong>PDF</strong> de la barre de commandes ; <strong>PDF gros caractères</strong> : bouton du même nom, <kbd>G</kbd> au clavier, ou bouton <strong>PDF+</strong> de la barre. Le fichier arrive dans les téléchargements (sur iPhone et iPad : application Fichiers).</li>
+    <li><strong>Android</strong> : bouton « Enregistrer en PDF » de l'écran de réglages, ou icône PDF de la barre de commandes ; bouton « PDF gros caractères » ou icône A+ pour la version gros caractères ; l'appli propose l'endroit où enregistrer.</li>
+  </ul>
+  <p>Ce que contient la feuille :</p>
+  <ul>
+    <li>l'<strong>artiste</strong> et le <strong>titre</strong>, puis un cadre avec le tempo, le capo, le rythme (flèches ↓ ↑), le lien d'origine (cliquable), les accords et la tonalité (« Jouer en » si vous transposez) ;</li>
+    <li>les <strong>schémas des accords</strong> de guitare ;</li>
+    <li>le texte avec les <strong>accords en gras</strong>, sur <strong>deux colonnes</strong> si les lignes sont assez courtes (sinon une seule colonne). La taille des lettres s'adapte pour qu'aucune ligne ne passe à la ligne suivante : les accords restent au-dessus des bonnes syllabes ;</li>
+    <li>le <strong>PDF gros caractères</strong> garde l'en-tête mais imprime les paroles et les accords sur une seule colonne, en utilisant presque toute la largeur de la page, à la plus grande taille possible. Pratique pour les yeux fatigués ou la lecture à distance.</li>
+  </ul>
+  <ul>
+    <li>Le PDF reprend ce qui s'affiche : les accords sont <strong>transposés</strong> si vous avez choisi une autre tonalité.</li>
+    <li>Avec un <strong>programme</strong>, un seul PDF contient tous les morceaux, chacun commençant sur une nouvelle page (« Page 1 / 2 » compte les pages de chaque morceau). Il porte le nom de votre fichier ; pour un seul morceau, « Artiste - Titre.pdf ».</li>
+    <li>Les couleurs, le thème et l'alternance de couleurs de l'écran ne servent pas au PDF : tout est en noir sur blanc pour économiser l'encre.</li>
+  </ul>
+
+  <h3 id="preparer-fichiers-word">Fichiers Word</h3>
+  <p>Les fichiers <code>.docx</code> sont lus directement : le texte des paragraphes, les lignes vides et les tableaux (ligne par ligne). La mise en forme (gras, couleurs, polices) et les images ne sont pas reprises, car le Prompteur affiche tout avec ses propres couleurs et sa propre police. L'ancien format <code>.doc</code> n'est pas lu : enregistrez simplement le document en <code>.docx</code>.</p>
+</section>
+
+<!-- ============================================================ -->
+<section id="reglages">
+  <h2><span class="num">5</span> Les réglages</h2>
+  <div class="tableau-defile">
+  <table>
+    <thead><tr><th>Réglage</th><th>À quoi il sert</th><th>Valeurs</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Taille des caractères</strong></td><td>Hauteur des lettres. Plus c'est grand, moins il tient de lignes à l'écran.</td><td>PC et web : 20 à 200<br>Android : 16 à 200</td></tr>
+      <tr><td><strong>Vitesse de défilement</strong></td><td>Rapidité du défilement.</td><td>5 à 300</td></tr>
+      <tr><td><strong>Durée totale</strong></td><td>Alternative à la vitesse : vous indiquez la durée du morceau en minutes, la vitesse est calculée pour que le texte se termine à ce moment. Laissez vide pour utiliser la vitesse.</td><td>en minutes (ex. 3,5)</td></tr>
+      <tr><td><strong>Thème</strong></td><td>Couleur du fond et du texte.</td><td>Blanc sur noir, Jaune sur noir, Noir sur blanc</td></tr>
+      <tr><td><strong>Police</strong></td><td>« Chasse fixe » pour des accords bien alignés, « Standard » pour un texte courant.</td><td>PC : Arial, Verdana, Calibri, Times New Roman, Consolas, DejaVu Sans Mono, Courier New<br>Android : Chasse fixe / Standard<br>Web : DejaVu Sans Mono, Courier New, Arial, Verdana, Times New Roman</td></tr>
+      <tr><td><strong>Capo, tempo, rythme, lien, intro</strong></td><td>Cases facultatives de l'écran de réglages (web) : capo, tempo en BPM, signature et sens du gratté, lien vers l'original. Le bouton « ♫ Écouter l'intro » joue la ligne <code>[intro]</code> du texte. Voir <a href="#preparer-rythme-et-sens-du-gratte">Rythme, tempo et sens du gratté</a>, <a href="#preparer-intro-sonore">Intro sonore</a> et <a href="#preparer-intro-arpege">Intro en arpège</a>.</td><td>Tempo : 20 à 300<br>Rythme : <code>4/4 |BBHB| |BHHB|</code></td></tr>
+      <tr><td><strong>Alterner deux couleurs</strong></td><td>Une couleur pour les lignes impaires, une autre pour les lignes paires.</td><td>Rouge, Blanc, Jaune, Vert, Cyan, Orange, Noir</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>Sur <strong>Android</strong> et sur le <strong>web</strong>, vos derniers réglages d'affichage sont conservés d'une utilisation à l'autre (dans le navigateur, pour le web). Sur <strong>PC</strong>, le plus pratique est de <a href="#entete">mémoriser les réglages dans le fichier</a> de chaque morceau.</p>
+</section>
+
+<!-- ============================================================ -->
+<section id="entete">
+  <h2><span class="num">6</span> Réglages dans le fichier</h2>
+  <p>Chaque morceau a sa vitesse et sa taille idéales. Plutôt que de les retrouver à chaque fois, écrivez-les <strong>tout en haut du fichier</strong>, une par ligne, en commençant par <code>@</code>. Le Prompteur les lit à l'ouverture, les applique, et <strong>ne les affiche pas</strong>.</p>
+<pre>@vitesse=85
+@taille=40
+@alterner=oui
+@couleur1=Rouge
+@couleur2=Blanc
+@police=chasse fixe
+Am            F
+Quand la nuit tombe sur la ville
+C             G
+Je pense encore à toi</pre>
+  <div class="tableau-defile">
+  <table>
+    <thead><tr><th>Ligne</th><th>Signification</th><th>Exemples</th></tr></thead>
+    <tbody>
+      <tr><td><code>@vitesse=</code></td><td>Vitesse de défilement</td><td><code>@vitesse=85</code></td></tr>
+      <tr><td><code>@taille=</code></td><td>Taille des caractères</td><td><code>@taille=40</code></td></tr>
+      <tr><td><code>@duree=</code></td><td>Durée totale en minutes (remplace la vitesse)</td><td><code>@duree=3.5</code></td></tr>
+      <tr><td><code>@alterner=</code></td><td>Alternance de deux couleurs</td><td><code>oui</code> ou <code>non</code></td></tr>
+      <tr><td><code>@couleur1=</code><br><code>@couleur2=</code></td><td>Couleurs des lignes impaires / paires</td><td>Rouge, Blanc, Jaune, Vert, Cyan, Orange, Noir</td></tr>
+      <tr><td><code>@theme=</code></td><td>Fond et texte</td><td>Blanc sur noir, Jaune sur noir, Noir sur blanc</td></tr>
+      <tr><td><code>@police=</code></td><td>Style de police</td><td><code>chasse fixe</code> ou <code>standard</code></td></tr>
+      <tr><td><code>@titre=</code><br><code>@artiste=</code></td><td>Titre et artiste affichés en gros avant le texte</td><td><code>@titre=Hôtel California</code></td></tr>
+      <tr><td><code>@capo=</code></td><td>Case où le capodastre est posé (1 à 12) ; les accords restent ceux que l'on joue, le son est plus aigu. Affiché avec « sonne en … »</td><td><code>@capo=2</code></td></tr>
+      <tr><td><code>@tempo=</code></td><td>Tempo en battements par minute (20 à 300), affiché avant le texte et dans le PDF</td><td><code>@tempo=96</code></td></tr>
+      <tr><td><code>@rythme=</code></td><td>Signature rythmique et sens du gratté, affichés avant le texte (B = bas, H = haut, - = silence, x = étouffé)</td><td><code>@rythme=4/4 |BBHB| |BHHB|</code></td></tr>
+      <tr><td><code>[intro]</code></td><td>Ligne d'accords de l'intro (dans le texte, pas dans l'en-tête) ; jouée avec le bouton ♫ ou la touche J</td><td><code>[intro] Am F C G</code></td></tr>
+      <tr><td><code>[intro-arpège]</code></td><td>Intro en arpège (dans le texte) : accords suivis des numéros de cordes à jouer ; même bouton ♫ / touche J</td><td><code>[intro-arpège] Bm[4,2,3,1] F#7[5,3,4,2]</code></td></tr>
+      <tr><td><code>@lien=</code></td><td>Lien vers la version originale (vidéo, audio) ; touche E ou bouton ♪ pendant la lecture</td><td><code>@lien=https://www.youtube.com/watch?v=1hMkGTlhgVI</code></td></tr>
+      <tr><td><code>@accords=</code></td><td>Schémas d'accords de guitare avant le texte</td><td><code>Am, C, G, F</code> ou <code>auto</code></td></tr>
+      <tr><td><code>@alignement=</code></td><td>Alignement du texte</td><td><code>gauche</code> ou <code>centre</code></td></tr>
+      <tr><td><code>@tonalite=</code></td><td>Tonalité d'origine du morceau</td><td><code>Am</code>, <code>C</code>, <code>F#m</code>, <code>Sib</code></td></tr>
+      <tr><td><code>@transposer=</code></td><td>Tonalité à jouer, ou décalage en demi-tons (demande <code>@tonalite=</code> sauf pour un décalage)</td><td><code>Cm</code>, <code>D</code>, <code>+3</code>, <code>-2</code></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <ul>
+    <li>Les lignes <code>@</code> doivent être <strong>tout en haut</strong> du fichier, sans texte avant elles.</li>
+    <li>Un réglage absent garde la valeur de l'écran de réglages. Un fichier sans ces lignes fonctionne comme d'habitude.</li>
+    <li>Majuscules et minuscules n'ont pas d'importance.</li>
+    <li>Les mêmes lignes fonctionnent sur PC, sur Android et sur le web : un fichier peut donc être échangé entre musiciens, avec ses réglages.</li>
+  </ul>
+
+  <h3 id="entete-enregistrer-les-reglages-sans-les-ecrire">Enregistrer les réglages sans les écrire à la main</h3>
+  <div class="deux">
+    <div class="carte">
+      <h3 style="margin-top:0">Sur PC</h3>
+      <p>Pendant la lecture, ajustez la vitesse avec <kbd>↑</kbd> <kbd>↓</kbd>, puis appuyez sur <kbd>S</kbd> : les lignes sont écrites en haut du fichier (<code>.txt</code> ou <code>.md</code>) avec la vitesse du moment.</p>
+      <p>Pour un document Word, ou pour copier les lignes : menu <strong>Fichier &gt; Réglages du fichier…</strong> (boutons « Copier » et « Copie .txt »).</p>
+    </div>
+    <div class="carte">
+      <h3 style="margin-top:0">Sur Android</h3>
+      <p>Mettez en pause en touchant l'écran, puis touchez l'icône <strong>disquette</strong> de la barre : les lignes s'affichent avec la vitesse du moment. Vous pouvez les <em>copier</em>, ou <em>enregistrer le texte</em> dans un nouveau fichier <code>.txt</code> qui les contient.</p>
+    </div>
+  </div>
+  <div class="carte" style="margin-bottom:1rem">
+    <h3 style="margin-top:0">Sur le web (Mac, iPhone…)</h3>
+    <p>Une page web ne peut pas modifier votre fichier : le bouton <strong>Réglages du fichier</strong> (ou la touche <kbd>S</kbd> pendant la lecture, ou la disquette 💾 de la barre) fournit à la place une <strong>copie <code>.txt</code></strong> du texte avec les lignes de réglages en tête, à télécharger, ou les lignes à copier-coller. Remplacez ensuite votre fichier par cette copie.</p>
+  </div>
+  <div class="note">
+    <strong>Ce que le Prompteur ne modifie jamais</strong>
+    Le texte de vos morceaux n'est jamais changé : seules les lignes <code>@</code> du début sont ajoutées ou mises à jour.
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<section id="lecture">
+  <h2><span class="num">7</span> Pendant la lecture</h2>
+
+  <h3 id="lecture-sur-pc-clavier">Sur PC (clavier)</h3>
+  <p>Le texte défile dès que vous lancez le prompteur, en plein écran, souris masquée.</p>
+  <div class="tableau-defile">
+  <table>
+    <thead><tr><th>Touche</th><th>Action</th></tr></thead>
+    <tbody>
+      <tr><td><kbd>Espace</kbd> <kbd>→</kbd> <kbd>Page suiv.</kbd> <kbd>Entrée</kbd></td><td>Pause / reprise</td></tr>
+      <tr><td><kbd>←</kbd> <kbd>Page préc.</kbd></td><td>Recule de trois lignes (pour reprendre un passage)</td></tr>
+      <tr><td><kbd>↑</kbd> / <kbd>↓</kbd></td><td>Vitesse + / −</td></tr>
+      <tr><td><kbd>+</kbd> / <kbd>−</kbd></td><td>Taille du texte + / −</td></tr>
+      <tr><td><kbd>Début</kbd></td><td>Retour au début du texte</td></tr>
+      <tr><td>Molette de la souris</td><td>Déplacement manuel dans le texte</td></tr>
+      <tr><td><kbd>S</kbd></td><td>Enregistre les réglages du moment dans le fichier</td></tr>
+      <tr><td><kbd>J</kbd></td><td>Joue l'intro (ligne <code>[intro]</code>) ; une seconde pression l'arrête</td></tr>
+      <tr><td><kbd>E</kbd></td><td>Ouvre le lien vers l'original (si le morceau en a un) et met en pause</td></tr>
+      <tr><td><kbd>I</kbd></td><td>Enregistre la partition en PDF</td></tr>
+      <tr><td><kbd>G</kbd></td><td>Enregistre le PDF en gros caractères</td></tr>
+      <tr><td><kbd>Échap</kbd></td><td>Quitte le prompteur</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>La vitesse ou la taille s'affiche brièvement en haut à droite à chaque changement, et reste affichée en pause.</p>
+
+  <h3 id="lecture-sur-android-toucher">Sur Android (toucher)</h3>
+  <p>La lecture démarre <strong>en pause</strong> : touchez l'écran pour lancer le défilement.</p>
+  <ul>
+    <li><strong>Toucher l'écran</strong> : pause. La barre de commandes apparaît en bas. Un nouveau toucher reprend.</li>
+    <li><strong>Barre de commandes</strong> (en pause) : ▶ reprendre · <strong>−</strong> / <strong>+</strong> vitesse · taille du texte − / + · retour au début · disquette (réglages du fichier) · ✕ quitter.</li>
+    <li><strong>En pause</strong>, faites aussi glisser le texte au doigt pour vous replacer.</li>
+    <li><strong>Bouton retour</strong> d'Android : quitte la lecture.</li>
+  </ul>
+
+  <h3 id="lecture-sur-mac-pc-ou-iphone-version-web">Sur Mac, PC ou iPhone (version web)</h3>
+  <p>Avec un clavier (ou une pédale), les touches sont les mêmes que sur PC. Sur un écran tactile, c'est comme sur Android. La barre de commandes propose aussi, selon le morceau, le bouton <strong>♪</strong> (lien vers l'original) et le bouton <strong>♫</strong> (intro).</p>
+  <ul>
+    <li><strong>Clavier</strong> : <kbd>Espace</kbd> <kbd>→</kbd> <kbd>Page suiv.</kbd> <kbd>Entrée</kbd> pause / reprise · <kbd>←</kbd> recul de trois lignes · <kbd>↑</kbd> <kbd>↓</kbd> vitesse · <kbd>+</kbd> <kbd>−</kbd> taille · <kbd>Début</kbd> retour au début · <kbd>N</kbd> <kbd>P</kbd> <kbd>L</kbd> morceaux · <kbd>S</kbd> copie avec les réglages · <kbd>E</kbd> écouter l'original · <kbd>J</kbd> jouer l'intro · <kbd>I</kbd> PDF · <kbd>G</kbd> PDF gros caractères · <kbd>Échap</kbd> quitter.</li>
+    <li><strong>Toucher</strong> : un appui = pause (la barre de commandes apparaît), un autre appui = reprise ; en pause, faites glisser le texte au doigt.</li>
+    <li><strong>Plein écran</strong> : automatique sur Mac et PC (<kbd>Échap</kbd> pour sortir). Sur iPhone, Safari ne l'offre pas : ajoutez la page à l'écran d'accueil (voir <a href="#installation">Installation</a>) pour une lecture sans barre d'adresse.</li>
+    <li><strong>Rotation</strong> : le navigateur ne peut pas faire pivoter l'iPhone. Tournez-le vous-même, avec le verrouillage de l'orientation désactivé ; le texte se remet en page tout seul.</li>
+  </ul>
+
+  <div class="note">
+    <strong>Écran toujours allumé</strong>
+    Pendant la lecture, l'ordinateur ou le téléphone ne se met pas en veille. À la sortie, tout redevient normal.
+  </div>
+  <p>Quand le texte arrive à la fin, le défilement s'arrête de lui-même.</p>
+</section>
+
+<!-- ============================================================ -->
+<section id="pedale">
+  <h2><span class="num">8</span> Pédale Bluetooth</h2>
+  <p>Avec une <strong>pédale tourne-page</strong> Bluetooth, vous gardez les deux mains sur l'instrument : un appui du pied lance ou arrête le défilement.</p>
+
+  <h3 id="pedale-choisir-la-pedale">Choisir la pédale</h3>
+  <p>Il faut un modèle qui fonctionne comme un <strong>clavier Bluetooth</strong> (il envoie des touches comme les flèches ou la barre d'espace). Certains modèles utilisent le protocole MIDI, que le Prompteur ne comprend pas : vérifiez-le sur la fiche du produit. Les marques les plus courantes sont AirTurn, PageFlip et IK Multimedia (iRig BlueTurn).</p>
+
+  <h3 id="pedale-la-connecter">La connecter</h3>
+  <ol>
+    <li>Allumez la pédale et mettez-la en mode d'appairage (voir sa notice).</li>
+    <li>Sur Windows : <em>Paramètres &gt; Bluetooth et appareils &gt; Ajouter un appareil</em>. Sur Android, iPhone et iPad : <em>Réglages (ou Paramètres) &gt; Bluetooth</em>. Sur Mac : <em>Réglages Système &gt; Bluetooth</em>.</li>
+    <li>Réglez la pédale en mode <strong>clavier</strong>, avec « flèche droite » pour la pédale de droite et « flèche gauche » pour celle de gauche (selon sa notice).</li>
+    <li>Lancez le Prompteur : la pédale pilote la lecture.</li>
+  </ol>
+
+  <h3 id="pedale-ce-que-fait-chaque-touche">Ce que fait chaque touche</h3>
+  <div class="tableau-defile">
+  <table>
+    <thead><tr><th>Touche envoyée</th><th>Action</th></tr></thead>
+    <tbody>
+      <tr><td><kbd>→</kbd> <kbd>Page suiv.</kbd> <kbd>Espace</kbd> <kbd>Entrée</kbd></td><td>Pause / reprise</td></tr>
+      <tr><td><kbd>←</kbd> <kbd>Page préc.</kbd></td><td>Recule de trois lignes</td></tr>
+      <tr><td><kbd>↑</kbd> / <kbd>↓</kbd></td><td>Vitesse + / −</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>Un appui un peu long ne déclenche pas deux fois l'action : les répétitions de touche dans un quart de seconde sont ignorées.</p>
+</section>
+
+<!-- ============================================================ -->
+<section id="confort">
+  <h2><span class="num">9</span> Conseils de confort</h2>
+  <ul>
+    <li><strong>Contraste</strong> : le thème « Jaune sur noir » est souvent très lisible, surtout avec une vue fragile. Essayez-le, puis gardez ce qui vous convient.</li>
+    <li><strong>Taille</strong> : choisissez une taille qui laisse voir deux ou trois lignes à venir, pour anticiper sans être gêné. Elle peut atteindre 200.</li>
+    <li><strong>Vitesse</strong> : commencez lentement, puis augmentez avec <kbd>↑</kbd> ou le bouton <strong>+</strong> jusqu'à ce que le défilement colle au morceau. Enregistrez alors les réglages dans le fichier.</li>
+    <li><strong>Une taille par morceau</strong> : grâce aux lignes <code>@taille=</code> et <code>@vitesse=</code>, chaque partition retrouve ses propres réglages sans manipulation.</li>
+    <li><strong>Sur smartphone</strong> : posez-le à l'horizontale sur le pupitre, luminosité réglée assez haut, et branchez-le si la répétition est longue.</li>
+    <li><strong>Cette page</strong> : les boutons <strong>A+</strong>, <strong>A−</strong> et <strong>Contraste</strong>, en haut, agrandissent ce texte ou passent en jaune sur noir.</li>
+  </ul>
+</section>
+
+<!-- ============================================================ -->
+<section id="depannage">
+  <h2><span class="num">10</span> En cas de souci</h2>
+
+  <details>
+    <summary>Les lignes « @vitesse=… » s'affichent à l'écran au lieu d'être appliquées</summary>
+    <p>Vous utilisez sans doute une ancienne version, qui ne connaît pas encore les réglages dans le fichier. Ouvrez <em>Aide &gt; À propos</em> (PC) ou le bouton <em>À propos</em> (Android) : il faut la version <strong>1.1</strong> ou plus récente. Vérifiez aussi que les lignes <code>@</code> sont tout en haut du fichier, une par ligne, avec un signe <code>=</code>.</p>
+  </details>
+
+  <details>
+    <summary>Les accords ne sont pas au-dessus des bonnes syllabes</summary>
+    <p>Choisissez la police <strong>« Chasse fixe »</strong>, décalez les accords avec des <strong>espaces</strong> plutôt qu'avec des tabulations, et vérifiez qu'aucune ligne n'est trop longue pour l'écran (diminuez la taille si besoin). Pour un fichier Word, les espaces doivent être de vraies espaces, pas un alignement obtenu avec des tabulations ou une police à largeur variable.</p>
+  </details>
+
+  <details>
+    <summary>Le fichier Word ne s'ouvre pas</summary>
+    <p>Seul le format <code>.docx</code> est lu. Dans Word, faites <em>Fichier &gt; Enregistrer sous</em> et choisissez « Document Word (*.docx) ». Si le document contient surtout des images ou des zones de texte, enregistrez-le plutôt en <code>.txt</code>.</p>
+  </details>
+
+  <details>
+    <summary>La pédale ne réagit pas</summary>
+    <p>Vérifiez qu'elle est bien appairée dans les réglages Bluetooth de l'appareil et qu'elle est réglée en mode <strong>clavier</strong> (et non MIDI). Ouvrez le Bloc-notes, ou n'importe quel champ de saisie : un appui doit y produire une action de flèche ou de page. Puis relancez le Prompteur.</p>
+  </details>
+
+  <details>
+    <summary>Le défilement est saccadé sur le smartphone</summary>
+    <p>Utilisez la version Android <strong>1.1.1</strong> ou plus récente, qui déroule le défilement en une seule animation. Fermez les autres applications ouvertes et évitez le mode économie d'énergie pendant la lecture.</p>
+  </details>
+
+  <details>
+    <summary>Le défilement est trop rapide ou trop lent</summary>
+    <p>Pendant la lecture, utilisez <kbd>↑</kbd> / <kbd>↓</kbd> sur PC, ou <strong>+</strong> / <strong>−</strong> dans la barre sur Android. Si vous avez fixé une <em>durée totale</em>, changer la vitesse à la main l'annule : la vitesse choisie est alors conservée.</p>
+  </details>
+
+  <details>
+    <summary>Version web : l'iPhone ne passe pas en paysage</summary>
+    <p>Un site web ne peut pas forcer la rotation sur iPhone. Désactivez le verrouillage de l'orientation (Centre de contrôle), puis tournez le téléphone : le Prompteur remet le texte en page.</p>
+  </details>
+
+  <details>
+    <summary>Version web : l'écran s'éteint pendant la lecture</summary>
+    <p>L'écran reste allumé grâce à une fonction que seuls les navigateurs récents offrent (Safari à partir d'iOS 16.4, par exemple). Mettez le téléphone à jour, ou réglez le délai de mise en veille sur « Jamais » le temps du spectacle.</p>
+  </details>
+
+  <details>
+    <summary>Version web : mes réglages ne sont pas enregistrés dans mon fichier</summary>
+    <p>C'est normal : une page web ne peut pas modifier un fichier. Utilisez le bouton <em>Réglages du fichier</em> (ou la touche <kbd>S</kbd>) pour télécharger une copie du texte avec ses réglages en tête, puis remplacez votre fichier par cette copie.</p>
+  </details>
+
+  <details>
+    <summary>Version web : le fichier Word ne s'ouvre pas</summary>
+    <p>La lecture des fichiers <code>.docx</code> demande un navigateur récent. Si elle échoue, enregistrez le document en <code>.txt</code>, ou collez son texte avec <em>Coller un texte</em>.</p>
+  </details>
+
+  <details>
+    <summary>Windows affiche un avertissement au lancement</summary>
+    <p>Voir <a href="#installation">Installation</a> : cliquez sur <em>Informations complémentaires</em>, puis <em>Exécuter quand même</em>.</p>
+  </details>
+
+  <details>
+    <summary>Les lettres accentuées s'affichent bizarrement</summary>
+    <p>Le Prompteur reconnaît les encodages courants. Si un caractère reste incorrect, ouvrez le fichier dans le Bloc-notes et enregistrez-le avec l'encodage <strong>UTF-8</strong> (<em>Fichier &gt; Enregistrer sous &gt; Encodage</em>).</p>
+  </details>
+</section>
+
+<!-- ============================================================ -->
+<section id="apropos">
+  <h2><span class="num">11</span> À propos</h2>
+  <div class="carte" style="display:flex; gap:1.2rem; align-items:center; flex-wrap:wrap">
+    <img data-logo src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt="" width="96" height="96">
+    <div>
+      <p style="margin-top:0"><strong>Prompteur</strong> – version web 3.0 (la version à jour) ; versions PC 2.7 et Android 2.7.0 (figées)</p>
+      <p>© 2026 Philippe PETIT. Programme libre et gratuit, créé pour améliorer le quotidien des musiciens, y compris ceux dont la vue est fragile, et partagé sans contrepartie.</p>
+      <p style="margin-bottom:0">© 2026 Philippe PETIT – tous droits réservés. Usage gratuit ; copie, modification ou redistribution du code interdites sans accord de l'auteur. Développé en Python (version PC : tkinter ; version Android : Flet) et en HTML / JavaScript (version web). Police intégrée : <em>DejaVu Sans Mono</em>, sous licence libre (le fichier <code>LICENCE_DejaVu.txt</code> accompagne le programme).</p>
+    </div>
+  </div>
+</section>
+
+</main>
+</div>
+
+<footer>Prompteur – aide et tutoriel · Fichier autonome : il fonctionne hors connexion dans n'importe quel navigateur.</footer>
+
+<script>
+(function () {
+  var racine = document.documentElement;
+  var taille = 112.5;
+  function lire(cle) { try { return localStorage.getItem(cle); } catch (e) { return null; } }
+  function ecrire(cle, val) { try { localStorage.setItem(cle, val); } catch (e) {} }
+
+  function appliquerTaille() { racine.style.fontSize = taille + "%"; }
+  var t = parseFloat(lire("prompteur-aide-taille"));
+  if (t >= 90 && t <= 220) { taille = t; appliquerTaille(); }
+
+  document.getElementById("plus").addEventListener("click", function () {
+    taille = Math.min(220, taille + 12.5); appliquerTaille(); ecrire("prompteur-aide-taille", taille);
+  });
+  document.getElementById("moins").addEventListener("click", function () {
+    taille = Math.max(90, taille - 12.5); appliquerTaille(); ecrire("prompteur-aide-taille", taille);
+  });
+
+  var bouton = document.getElementById("contraste");
+  function majContraste(actif) {
+    if (actif) { racine.setAttribute("data-contraste", "eleve"); } else { racine.removeAttribute("data-contraste"); }
+    bouton.setAttribute("aria-pressed", actif ? "true" : "false");
+    bouton.textContent = actif ? "Contraste : activé" : "Contraste";
+  }
+  majContraste(lire("prompteur-aide-contraste") === "1");
+  bouton.addEventListener("click", function () {
+    var actif = racine.getAttribute("data-contraste") !== "eleve";
+    majContraste(actif); ecrire("prompteur-aide-contraste", actif ? "1" : "0");
+  });
+})();
+</script>
+<script>document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;var c=document.getElementById(a.getAttribute("href").slice(1));if(!c)return;e.preventDefault();c.scrollIntoView({behavior:"smooth",block:"start"});if(c.tagName==="DETAILS")c.open=true;});</script>
+<script>document.querySelectorAll("img[data-logo]").forEach(function(i){i.src=document.querySelector("link[rel=icon]").href;});</script>
+</body>
+</html>

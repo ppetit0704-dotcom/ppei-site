@@ -1,0 +1,9 @@
+PROMPTEUR (version web) - (c) 2026 Philippe PETIT - Tous droits reserves.
+
+Vous pouvez utiliser le Prompteur gratuitement, pour votre usage personnel ou entre musiciens,
+et en partager le lien.
+
+Sans l'accord ecrit de l'auteur, il est interdit de copier, extraire, modifier, decompiler
+ou redistribuer le code du Prompteur, en tout ou en partie, ou de le revendre.
+
+La police DejaVu Sans Mono integree reste soumise a sa propre licence libre (Bitstream Vera / DejaVu).
