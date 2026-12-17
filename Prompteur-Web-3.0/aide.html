@@ -196,6 +196,7 @@ footer { text-align: center; color: var(--doux); padding: 1.5rem 1rem 2.5rem; bo
       <ol class="sous">
         <li><a href="#preparer-alterner-deux-couleurs">Alterner deux couleurs</a></li>
         <li><a href="#preparer-garder-les-accords-bien-alignes">Garder les accords bien alignés</a></li>
+        <li><a href="#preparer-textes-avec-accolades">Textes copiés avec des accords entre accolades</a></li>
         <li><a href="#preparer-plusieurs-morceaux-dans-un-meme-fichier-">Plusieurs morceaux dans un même fichier (programme)</a></li>
         <li><a href="#preparer-titre-artiste-et-schemas-d-accords">Titre, artiste et schémas d'accords</a></li>
         <li><a href="#preparer-rythme-et-sens-du-gratte">Rythme, tempo et sens du gratté</a></li>
@@ -363,6 +364,15 @@ Et le temps passe doucement</pre>
     <li>Décalez les accords avec des <strong>espaces</strong> (pas avec des tabulations).</li>
     <li>Gardez la police <strong>« Chasse fixe »</strong> : toutes les lettres y ont la même largeur, donc chaque accord reste au-dessus de la bonne syllabe.</li>
     <li>Si une ligne est trop longue pour l'écran, elle passe à la ligne suivante et l'alignement est perdu : réduisez alors un peu la taille.</li>
+  </ul>
+
+  <h3 id="preparer-textes-avec-accolades">Textes copiés avec des accords entre accolades (version web 3.2)</h3>
+  <p>Certains sites de chansons notent les accords entre accolades : <code>{D}</code>, <code>{G}</code>… Le Prompteur les <strong>nettoie tout seul</strong> à l'ouverture d'un fichier et au « Coller un texte ».</p>
+  <ul>
+    <li>Chaque accolade est remplacée par une <strong>espace</strong> : <code>{G}      {D}</code> devient <code> G       D </code>. Les colonnes ne bougent pas, les accords restent donc au-dessus des bonnes syllabes (les lignes de paroles de ces sites commencent justement par une espace).</li>
+    <li>Seuls les <strong>vrais accords</strong> sont touchés (<code>{Am}</code>, <code>{F#m7}</code>, <code>{D/F#}</code>…). Une accolade qui entoure autre chose reste telle quelle.</li>
+    <li>Une ligne qui mélange accords et mots, comme <code>{D}   Riff (voir en bas)</code>, n'est pas une ligne d'accords : elle s'affiche comme du texte, sans les accolades.</li>
+    <li>Une fenêtre indique le nombre de lignes nettoyées. Le <strong>voyant</strong> passe au rouge : le texte propre n'est pas encore enregistré, utilisez <em>✎ Éditer le texte ▸ Enregistrer</em> ou 💾.</li>
   </ul>
 
   <h3 id="preparer-plusieurs-morceaux-dans-un-meme-fichier-">Plusieurs morceaux dans un même fichier (programme)</h3>
@@ -814,7 +824,7 @@ Je pense encore à toi</pre>
   <div class="carte" style="display:flex; gap:1.2rem; align-items:center; flex-wrap:wrap">
     <img data-logo src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt="" width="96" height="96">
     <div>
-      <p style="margin-top:0"><strong>Prompteur</strong> – version web 3.1 (la version à jour) ; versions PC 2.7 et Android 2.7.0 (figées)</p>
+      <p style="margin-top:0"><strong>Prompteur</strong> – version web 3.2 (la version à jour) ; versions PC 2.7 et Android 2.7.0 (figées)</p>
       <p>© 2026 Philippe PETIT. Programme libre et gratuit, créé pour améliorer le quotidien des musiciens, y compris ceux dont la vue est fragile, et partagé sans contrepartie.</p>
       <p style="margin-bottom:0">© 2026 Philippe PETIT – tous droits réservés. Usage gratuit ; copie, modification ou redistribution du code interdites sans accord de l'auteur. Développé en Python (version PC : tkinter ; version Android : Flet) et en HTML / JavaScript (version web). Police intégrée : <em>DejaVu Sans Mono</em>, sous licence libre (le fichier <code>LICENCE_DejaVu.txt</code> accompagne le programme).</p>
     </div>
