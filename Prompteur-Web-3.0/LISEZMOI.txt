@@ -1,4 +1,4 @@
-PROMPTEUR WEB 3.0 - version HTML / JavaScript (Mac, iPhone, iPad, PC, Android)
+PROMPTEUR WEB 3.1 - version HTML / JavaScript (Mac, iPhone, iPad, PC, Android)
 
 Contenu
   index.html            le Prompteur complet (un seul fichier, il suffit pour l'utiliser)
