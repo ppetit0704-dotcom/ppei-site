@@ -222,6 +222,7 @@ footer { text-align: center; color: var(--doux); padding: 1.5rem 1rem 2.5rem; bo
         <li><a href="#lecture-sur-pc-clavier">Sur PC (clavier)</a></li>
         <li><a href="#lecture-sur-android-toucher">Sur Android (toucher)</a></li>
         <li><a href="#lecture-sur-mac-pc-ou-iphone-version-web">Sur Mac, PC ou iPhone (version web)</a></li>
+        <li><a href="#lecture-mode-entrainement">Mode entraînement : les schémas d'accords</a></li>
       </ol>
     </li>
     <li><a href="#pedale">Pédale Bluetooth</a>
@@ -678,6 +679,7 @@ Je pense encore à toi</pre>
       <tr><td>Molette de la souris</td><td>Déplacement manuel dans le texte</td></tr>
       <tr><td><kbd>S</kbd></td><td>Enregistre les réglages du moment dans le fichier</td></tr>
       <tr><td><kbd>J</kbd></td><td>Joue l'intro (ligne <code>[intro]</code>) ; une seconde pression l'arrête</td></tr>
+      <tr><td><kbd>T</kbd></td><td>Mode entraînement : schémas d'accords au-dessus de chaque phrase (activé / coupé)</td></tr>
       <tr><td><kbd>E</kbd></td><td>Ouvre le lien vers l'original (si le morceau en a un) et met en pause</td></tr>
       <tr><td><kbd>I</kbd></td><td>Enregistre la partition en PDF</td></tr>
       <tr><td><kbd>G</kbd></td><td>Enregistre le PDF en gros caractères</td></tr>
@@ -710,9 +712,18 @@ Je pense encore à toi</pre>
     Pendant la lecture, l'ordinateur ou le téléphone ne se met pas en veille. À la sortie, tout redevient normal.
   </div>
   <p>Quand le texte arrive à la fin, le défilement s'arrête de lui-même.</p>
+  <h3 id="lecture-mode-entrainement">Mode entraînement : les schémas d'accords (version 4.0)</h3>
+  <p>Pour apprendre un morceau, activez l'interrupteur <strong>Entraînement</strong>, à côté du bouton « Lancer le prompteur ». Pendant la lecture, une <strong>bande de petits schémas d'accords</strong>, avec le nom de chaque accord, s'affiche juste au-dessus de la ligne d'accords de chaque phrase.</p>
+  <ul>
+    <li><strong>Quels accords ?</strong> Par défaut, seulement ceux qui <em>changent</em> par rapport à la ligne d'accords précédente : un accord déjà dessiné et qui se répète n'est pas redessiné. Cochez <em>« montrer tous les accords à chaque phrase »</em> pour voir chaque schéma à chaque fois.</li>
+    <li><strong>Les schémas</strong> montrent ce que l'on joue : ils suivent la transposition, le capo et vos doigtés personnalisés (<code>@accord_Bm=…</code>). Un accord dont le doigté est inconnu garde son nom avec un cadre « ? ».</li>
+    <li><strong>Pendant la lecture</strong> : la touche <kbd>T</kbd> ou le bouton <strong>🎓</strong> de la barre de commandes active ou coupe le mode ; le texte reste à la même place.</li>
+    <li>La taille des schémas suit celle des caractères (<kbd>+</kbd> / <kbd>−</kbd>). En mode entraînement, le texte est toujours aligné à gauche.</li>
+    <li>Le choix de l'interrupteur est mémorisé sur l'appareil, mais n'est pas écrit dans le fichier du morceau.</li>
+  </ul>
+
 </section>
 
-<!-- ============================================================ -->
 <section id="pedale">
   <h2><span class="num">8</span> Pédale Bluetooth</h2>
   <p>Avec une <strong>pédale tourne-page</strong> Bluetooth, vous gardez les deux mains sur l'instrument : un appui du pied lance ou arrête le défilement.</p>
@@ -841,7 +852,7 @@ Je pense encore à toi</pre>
   <div class="carte" style="display:flex; gap:1.2rem; align-items:center; flex-wrap:wrap">
     <img data-logo src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt="" width="96" height="96">
     <div>
-      <p style="margin-top:0"><strong>Prompteur</strong> – version web 3.3.5 (la version à jour) ; versions PC 2.7 et Android 2.7.0 (figées)</p>
+      <p style="margin-top:0"><strong>Prompteur</strong> – version web 4.0 (la version à jour) ; versions PC 2.7 et Android 2.7.0 (figées)</p>
       <p>© 2026 Philippe PETIT. Programme libre et gratuit, créé pour améliorer le quotidien des musiciens, y compris ceux dont la vue est fragile, et partagé sans contrepartie.</p>
       <p style="margin-bottom:0">© 2026 Philippe PETIT – tous droits réservés. Usage gratuit ; copie, modification ou redistribution du code interdites sans accord de l'auteur. Développé en Python (version PC : tkinter ; version Android : Flet) et en HTML / JavaScript (version web). Police intégrée : <em>DejaVu Sans Mono</em>, sous licence libre (le fichier <code>LICENCE_DejaVu.txt</code> accompagne le programme).</p>
     </div>
