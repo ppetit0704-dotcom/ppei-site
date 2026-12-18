@@ -1,10 +1,11 @@
-PROMPTEUR WEB 4.0 - version HTML / JavaScript (Mac, iPhone, iPad, PC, Android)
+PROMPTEUR WEB 4.1 - version HTML / JavaScript (Mac, iPhone, iPad, PC, Android)
 
 Contenu
   index.html            le Prompteur complet (un seul fichier, il suffit pour l'utiliser)
   aide.html             le tutoriel complet (aussi accessible depuis le Prompteur : Mode d'emploi > Tutoriel complet)
   test-pedale.html      diagnostic d'une pedale Bluetooth (touches recues par le navigateur)
   sauvegardes.html      copie de secours et restauration non destructive des fichiers de morceaux
+  historique.html       historique des versions
   sw.js, manifest.webmanifest, icon-*.png
                         utilisation hors connexion et icone sur l'ecran d'accueil
 

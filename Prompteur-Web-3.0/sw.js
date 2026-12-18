@@ -1,9 +1,9 @@
 /*
- * Prompteur Web — service worker 4.0
+ * Prompteur Web — service worker 4.1
  * Cache limité aux ressources de cette application et à son dossier de publication.
  */
 const CACHE_PREFIX = "prompteur-web-";
-const CACHE_NAME = `${CACHE_PREFIX}4.0`;
+const CACHE_NAME = `${CACHE_PREFIX}4.1`;
 const APP_FILES = [
   "./",
   "index.html",
@@ -11,6 +11,7 @@ const APP_FILES = [
   "aide.html",
   "test-pedale.html",
   "sauvegardes.html",
+  "historique.html",
   "icon-180.png",
   "icon-192.png",
   "icon-512.png"
