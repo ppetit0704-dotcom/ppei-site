@@ -1,13 +1,23 @@
-PROMPTEUR WEB 3.2 - version HTML / JavaScript (Mac, iPhone, iPad, PC, Android)
+PROMPTEUR WEB 3.3.2
+Compatibilité : Mac, iPhone, iPad, PC, Android
 
-Contenu
-  index.html            le Prompteur complet (un seul fichier, il suffit pour l'utiliser)
-  aide.html             le tutoriel complet (aussi accessible depuis le Prompteur : Mode d'emploi > Tutoriel complet)
-  sw.js, manifest.webmanifest, icon-*.png
-                        facultatifs : utilisation hors connexion et icone sur l'ecran d'accueil
+Version 3.3.2 : ajout d'un outil de diagnostic autonome pour les pédales Bluetooth
+fonctionnant comme un clavier Bluetooth (HID). Le moteur musical reste inchangé.
 
-Utilisation locale : double-cliquer sur index.html.
-Publication (GitHub Pages) : mettre tous les fichiers dans un meme dossier du site, par exemple prompteur/.
-iPhone : Safari > Partager > Sur l'ecran d'accueil.
+Nouveauté
+  test-pedale.html      test local des touches envoyées par une pédale ;
+                        affiche la touche, son code, les répétitions et l'action attendue.
+  aide.html             tutoriel complet, avec lien vers le diagnostic.
+  index.html            Prompteur complet ; aide intégrée synchronisée.
+  sw.js                 cache hors connexion mis à jour et diagnostic précaché.
 
-Le JavaScript de index.html est volontairement illisible (protection du code). Licence : voir LICENCE.txt.
+Pour tester : connectez la pédale dans les réglages Bluetooth de l'appareil,
+choisissez le mode clavier/HID (pas MIDI), ouvrez test-pedale.html, touchez
+la zone de test et appuyez sur la pédale.
+
+Le diagnostic vérifie les événements clavier reçus par le navigateur. Il ne
+commande pas le Prompteur et ne certifie pas la compatibilité de chaque modèle.
+Pour le mode hors connexion, utiliser un hébergement HTTPS ou localhost.
+
+Le JavaScript principal reste volontairement protégé et n'a pas été modifié.
+Licence : voir LICENCE.txt.

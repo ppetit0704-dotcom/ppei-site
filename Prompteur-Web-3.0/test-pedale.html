@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#17324d">
+<title>Prompteur – Test de pédale Bluetooth</title>
+<style>
+:root{color-scheme:light dark;font-family:system-ui,-apple-system,Segoe UI,sans-serif}*{box-sizing:border-box}body{margin:0;background:#101820;color:#f4f6f8;min-height:100vh;padding:20px}.wrap{max-width:760px;margin:auto}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}h1{font-size:clamp(1.5rem,4vw,2.2rem);margin:.2em 0}.sub{color:#bdc8d2}.panel{background:#1d2b38;border:1px solid #405363;border-radius:16px;padding:18px;margin:16px 0}.big{font-size:clamp(2rem,8vw,4rem);font-weight:750;overflow-wrap:anywhere;min-height:1.3em}.muted{color:#b9c5cf}.ok{color:#9be7b0}.warn{color:#ffd27a}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px}.tile{background:#263746;border-radius:12px;padding:12px}.tile b{display:block;font-size:1.35rem;margin-top:4px}button,a.btn{border:0;border-radius:10px;padding:11px 15px;font:inherit;font-weight:650;background:#e6edf3;color:#13202b;text-decoration:none;cursor:pointer}button.secondary{background:#405363;color:#fff}.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:9px;border-bottom:1px solid #405363}kbd{background:#101820;border:1px solid #667987;border-radius:5px;padding:2px 6px}#zone{border:2px dashed #6b8191;border-radius:14px;padding:20px;text-align:center;margin-top:12px}#zone:focus{outline:3px solid #8cc8ff;outline-offset:3px}.foot{font-size:.9rem;color:#b9c5cf}a{color:#9ed0ff}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="top"><div><h1>Test de pédale Bluetooth</h1><div class="sub">Prompteur Web 3.3.2 · outil de diagnostic local</div></div><a class="btn" href="./index.html">← Retour au Prompteur</a></div>
+  <section class="panel">
+    <h2>1. Connectez la pédale</h2>
+    <p>Appairez-la dans les réglages Bluetooth de votre appareil et sélectionnez son mode <strong>clavier / HID</strong> (pas MIDI). Revenez ici, puis touchez la zone ci-dessous pour lui donner le focus.</p>
+    <div id="zone" tabindex="0" role="application" aria-label="Zone de test clavier">
+      <div class="muted">ZONE DE TEST — touchez ici, puis appuyez sur la pédale</div>
+      <div class="big" id="last">En attente…</div>
+      <div id="meaning" class="muted">Aucune touche reçue</div>
+    </div>
+    <p class="foot">Sur ordinateur, vous pouvez aussi utiliser le clavier. Si aucune touche n'apparaît, vérifiez l'appairage et le mode de la pédale.</p>
+  </section>
+  <section class="panel">
+    <h2>2. Résultat des tests</h2>
+    <div class="grid">
+      <div class="tile">Touches reçues<b id="total">0</b></div>
+      <div class="tile">Touches reconnues<b id="known">0</b></div>
+      <div class="tile">Répétitions clavier<b id="repeat">0</b></div>
+      <div class="tile">Dernière touche<b id="code">—</b></div>
+    </div>
+    <div class="row" style="margin-top:14px"><button id="reset" class="secondary" type="button">Remettre les compteurs à zéro</button><button id="focus" type="button">Redonner le focus à la zone</button></div>
+  </section>
+  <section class="panel">
+    <h2>3. Touches comprises par le Prompteur</h2>
+    <table><thead><tr><th>Touche envoyée</th><th>Action prévue</th></tr></thead><tbody>
+      <tr><td><kbd>→</kbd> <kbd>Page suivante</kbd> <kbd>Espace</kbd> <kbd>Entrée</kbd></td><td>Pause / reprise</td></tr>
+      <tr><td><kbd>←</kbd> <kbd>Page précédente</kbd></td><td>Recul de trois lignes</td></tr>
+      <tr><td><kbd>↑</kbd> / <kbd>↓</kbd></td><td>Vitesse + / −</td></tr>
+    </tbody></table>
+    <p class="foot">Ce test affiche les événements clavier reçus par le navigateur. Il ne commande pas le défilement du Prompteur et ne vérifie pas le comportement propre à chaque modèle de pédale.</p>
+  </section>
+  <p><a href="./aide.html#pedale">Consulter le tutoriel complet sur les pédales Bluetooth</a></p>
+</main>
+<script>
+(function(){
+  const zone=document.getElementById('zone'),last=document.getElementById('last'),meaning=document.getElementById('meaning');
+  const total=document.getElementById('total'),known=document.getElementById('known'),repeat=document.getElementById('repeat'),code=document.getElementById('code');
+  let n=0,k=0,r=0;
+  const actions={ArrowRight:'Pause / reprise',PageDown:'Pause / reprise',Space:'Pause / reprise',' ':'Pause / reprise',Enter:'Pause / reprise',ArrowLeft:'Recul de trois lignes',PageUp:'Recul de trois lignes',ArrowUp:'Vitesse +',ArrowDown:'Vitesse −'};
+  function update(){total.textContent=n;known.textContent=k;repeat.textContent=r;}
+  function keyName(e){return e.key===' '?'Espace':e.key;}
+  document.addEventListener('keydown',function(e){
+    if(!zone.contains(document.activeElement)) return;
+    if(['ArrowRight','ArrowLeft','ArrowUp','ArrowDown','PageUp','PageDown',' ','Enter'].includes(e.key)) e.preventDefault();
+    n++;if(e.repeat)r++;
+    const action=actions[e.key]||null;if(action)k++;
+    const name=keyName(e);last.textContent=name;meaning.textContent=action||'Touche reçue, mais non associée à une commande du Prompteur';meaning.className=action?'ok':'warn';code.textContent=e.code||'—';update();
+  });
+  document.getElementById('reset').addEventListener('click',()=>{n=0;k=0;r=0;last.textContent='En attente…';meaning.textContent='Aucune touche reçue';meaning.className='muted';code.textContent='—';update();zone.focus();});
+  document.getElementById('focus').addEventListener('click',()=>zone.focus());
+  zone.addEventListener('click',()=>zone.focus());
+  zone.focus();
+})();
+</script>
+</body>
+</html>
