@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#2e7d32">
+<title>Prompteur – Sauvegarde et restauration</title>
+<style>
+:root{color-scheme:light dark;--fond:#f4f6f4;--carte:#fff;--texte:#202820;--second:#5c685d;--bord:#d8e0d8;--vert:#287a3d;--vert2:#e8f4e9;--orange:#8a5412;--orangefond:#fff4df}
+@media(prefers-color-scheme:dark){:root{--fond:#151a16;--carte:#202820;--texte:#edf4ed;--second:#b3c0b4;--bord:#3b493d;--vert:#83cf91;--vert2:#263b2b;--orange:#f0bd70;--orangefond:#3c3020}}
+*{box-sizing:border-box}body{margin:0;background:var(--fond);color:var(--texte);font:16px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+main{max-width:820px;margin:0 auto;padding:24px 16px 48px}header{margin-bottom:22px}h1{font-size:clamp(1.6rem,5vw,2.2rem);margin:.2em 0}h2{font-size:1.2rem;margin:0 0 8px}p{margin:.5em 0;color:var(--second)}.carte{background:var(--carte);border:1px solid var(--bord);border-radius:16px;padding:20px;margin:16px 0;box-shadow:0 2px 10px #0000000a}.etape{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--vert2);color:var(--vert);font-weight:700;margin-right:8px}.ligne{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:14px}button,.bouton{appearance:none;border:0;border-radius:10px;padding:12px 16px;background:var(--vert);color:white;font-weight:650;font-size:1rem;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}button:disabled{opacity:.45;cursor:not-allowed}.secondaire{background:transparent;color:var(--texte);border:1px solid var(--bord)}input[type=file]{max-width:100%;padding:10px;border:1px solid var(--bord);border-radius:10px;background:var(--fond);color:var(--texte);width:100%}.info{padding:12px 14px;border-radius:10px;background:var(--vert2);color:var(--texte);margin-top:14px;overflow-wrap:anywhere}.attention{padding:12px 14px;border-radius:10px;background:var(--orangefond);color:var(--texte);margin-top:14px}.details{font-size:.92rem;color:var(--second);overflow-wrap:anywhere}.masque{display:none!important}.retour{display:inline-block;margin-bottom:12px;color:var(--vert);font-weight:650;text-decoration:none}.etat{font-weight:650;color:var(--vert)}footer{text-align:center;color:var(--second);font-size:.85rem;margin-top:30px}
+</style>
+</head>
+<body><main>
+<a class="retour" href="./aide.html">← Retour au tutoriel</a>
+<header><div aria-hidden="true">🎵</div><h1>Sauvegarde et restauration</h1><p>Protégez vos morceaux et vos programmes avant une mise à jour ou un changement d'appareil.</p></header>
+<section class="carte">
+<h2><span class="etape">1</span>Créer une sauvegarde</h2>
+<p>Sélectionnez le fichier utilisé par le Prompteur (.txt, .md ou .docx). La sauvegarde est une copie exacte : le contenu original n'est ni modifié ni envoyé sur Internet.</p>
+<input id="fichierSauve" type="file" accept=".txt,.md,.docx,text/plain,text/markdown,application/vnd.openxmlformats-officedocument.wordprocessingml.document">
+<div id="infoSauve" class="info masque" aria-live="polite"></div>
+<div class="ligne"><button id="btnSauve" disabled>⬇ Télécharger la sauvegarde</button></div>
+</section>
+<section class="carte">
+<h2><span class="etape">2</span>Restaurer une sauvegarde</h2>
+<p>Sélectionnez une copie de sauvegarde déjà enregistrée. Le Prompteur en téléchargera une nouvelle copie pour que vous puissiez la ranger ou la rouvrir.</p>
+<input id="fichierRestaure" type="file" accept=".txt,.md,.docx">
+<div id="infoRestaure" class="info masque" aria-live="polite"></div>
+<div class="ligne"><button id="btnRestaure" disabled>⬇ Télécharger la copie restaurée</button></div>
+<div class="attention"><strong>Prudence :</strong> la restauration ne remplace jamais automatiquement un fichier existant. Vérifiez la copie téléchargée, puis ouvrez-la dans le Prompteur. Conservez l'ancienne version tant que la nouvelle n'a pas été vérifiée.</div>
+</section>
+<section class="carte">
+<h2>Ce qu'il faut sauvegarder</h2>
+<ul><li>Un programme contenant plusieurs morceaux se sauvegarde en un seul fichier.</li><li>Les textes, paroles, accords et en-têtes <code>@…=</code> sont conservés à l'identique.</li><li>Les réglages d'affichage mémorisés dans le navigateur ne sont pas inclus dans le fichier de morceaux.</li></ul>
+<p class="details">La page travaille localement dans votre navigateur. Elle ne stocke pas vos fichiers et ne les transmet à aucun serveur.</p>
+</section>
+<footer>Prompteur Web 3.3.4 · Philippe PETIT</footer>
+</main>
+<script>
+(function(){
+  'use strict';
+  const $=id=>document.getElementById(id);
+  let fichierSauvegarde=null, fichierRestauration=null;
+  function echapper(s){return String(s).replace(/[&<>\"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;',"'":'&#39;'}[c]));}
+  function taille(n){if(n<1024)return n+' octets';if(n<1048576)return (n/1024).toFixed(1)+' Ko';return (n/1048576).toFixed(2)+' Mo';}
+  function nomSansExtension(n){return n.replace(/\.[^.]+$/,'');}
+  function extension(n){const m=n.match(/(\.[^.]+)$/);return m?m[1]:'.txt';}
+  function dateHeure(){const d=new Date();const p=n=>String(n).padStart(2,'0');return d.getFullYear()+p(d.getMonth()+1)+p(d.getDate())+'-'+p(d.getHours())+p(d.getMinutes())+p(d.getSeconds());}
+  async function empreinte(file){if(!crypto.subtle)return 'Non disponible sur ce navigateur';const hash=await crypto.subtle.digest('SHA-256',await file.arrayBuffer());return Array.from(new Uint8Array(hash),b=>b.toString(16).padStart(2,'0')).join('');}
+  function telecharger(blob,nom){const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download=nom;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);}
+  $('fichierSauve').addEventListener('change',async e=>{
+    fichierSauvegarde=e.target.files&&e.target.files[0]||null;$('btnSauve').disabled=!fichierSauvegarde;$('infoSauve').classList.toggle('masque',!fichierSauvegarde);
+    if(!fichierSauvegarde)return;
+    const empreinteTexte=await empreinte(fichierSauvegarde);
+    $('infoSauve').innerHTML='<strong>Fichier prêt :</strong> '+echapper(fichierSauvegarde.name)+'<br><span class="details">Taille : '+taille(fichierSauvegarde.size)+'<br>Empreinte SHA-256 : '+empreinteTexte+'</span>';
+  });
+  $('btnSauve').addEventListener('click',()=>{if(!fichierSauvegarde)return;const nom=nomSansExtension(fichierSauvegarde.name)+'-sauvegarde-'+dateHeure()+extension(fichierSauvegarde.name);telecharger(fichierSauvegarde.slice(0,fichierSauvegarde.size,fichierSauvegarde.type),nom);});
+  $('fichierRestaure').addEventListener('change',async e=>{
+    fichierRestauration=e.target.files&&e.target.files[0]||null;$('btnRestaure').disabled=!fichierRestauration;$('infoRestaure').classList.toggle('masque',!fichierRestauration);
+    if(!fichierRestauration)return;
+    const empreinteTexte=await empreinte(fichierRestauration);
+    $('infoRestaure').innerHTML='<strong>Copie sélectionnée :</strong> '+echapper(fichierRestauration.name)+'<br><span class="details">Taille : '+taille(fichierRestauration.size)+'<br>Empreinte SHA-256 : '+empreinteTexte+'</span>';
+  });
+  $('btnRestaure').addEventListener('click',()=>{if(!fichierRestauration)return;const nom=nomSansExtension(fichierRestauration.name).replace(/-sauvegarde-\d{8}-\d{6}$/,'')+'-restaure-'+dateHeure()+extension(fichierRestauration.name);telecharger(fichierRestauration.slice(0,fichierRestauration.size,fichierRestauration.type),nom);});
+})();
+</script>
+</body></html>

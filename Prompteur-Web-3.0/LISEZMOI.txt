@@ -1,23 +1,19 @@
-PROMPTEUR WEB 3.3.2
-Compatibilité : Mac, iPhone, iPad, PC, Android
+PROMPTEUR WEB 3.3.4 - version HTML / JavaScript (Mac, iPhone, iPad, PC, Android)
 
-Version 3.3.2 : ajout d'un outil de diagnostic autonome pour les pédales Bluetooth
-fonctionnant comme un clavier Bluetooth (HID). Le moteur musical reste inchangé.
+Contenu
+  index.html            le Prompteur complet (un seul fichier, il suffit pour l'utiliser)
+  aide.html             le tutoriel complet (aussi accessible depuis le Prompteur : Mode d'emploi > Tutoriel complet)
+  test-pedale.html      diagnostic d'une pedale Bluetooth (touches recues par le navigateur)
+  sauvegardes.html      copie de secours et restauration non destructive des fichiers de morceaux
+  sw.js, manifest.webmanifest, icon-*.png
+                        utilisation hors connexion et icone sur l'ecran d'accueil
 
-Nouveauté
-  test-pedale.html      test local des touches envoyées par une pédale ;
-                        affiche la touche, son code, les répétitions et l'action attendue.
-  aide.html             tutoriel complet, avec lien vers le diagnostic.
-  index.html            Prompteur complet ; aide intégrée synchronisée.
-  sw.js                 cache hors connexion mis à jour et diagnostic précaché.
+Utilisation locale : double-cliquer sur index.html.
+Publication (GitHub Pages) : mettre tous les fichiers dans un meme dossier du site, par exemple prompteur/.
+iPhone : Safari > Partager > Sur l'ecran d'accueil. Android : menu de Chrome > Installer l'application.
+Mode hors connexion : ouvrir une fois l'application apres une mise a jour pour installer le nouveau cache.
 
-Pour tester : connectez la pédale dans les réglages Bluetooth de l'appareil,
-choisissez le mode clavier/HID (pas MIDI), ouvrez test-pedale.html, touchez
-la zone de test et appuyez sur la pédale.
+Le numero de version s'affiche a cote du titre (ecran d'accueil) et dans A propos.
+Sauvegarde : fichiers .txt, .md et .docx uniquement ; les preferences d'affichage du navigateur n'y sont pas incluses.
 
-Le diagnostic vérifie les événements clavier reçus par le navigateur. Il ne
-commande pas le Prompteur et ne certifie pas la compatibilité de chaque modèle.
-Pour le mode hors connexion, utiliser un hébergement HTTPS ou localhost.
-
-Le JavaScript principal reste volontairement protégé et n'a pas été modifié.
-Licence : voir LICENCE.txt.
+Le JavaScript de index.html est volontairement illisible (protection du code). Licence : voir LICENCE.txt.
