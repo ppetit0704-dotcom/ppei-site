@@ -1,0 +1,164 @@
+@titre=QUAND LES CONS SONT BRAVES
+@artiste=MAXIME LE FORESTIER
+@vitesse=55
+@taille=28
+@alterner=oui
+@alignement=gauche
+@couleur1=Orange
+@couleur2=Jaune
+@theme=Blanc sur noir
+@police=chasse fixe
+@rythme=4/4 |BBHBH|
+@lien=https://www.youtube.com/watch?v=5LfGIHc4ZAI
+@accords=D,G, Em, A7, E7, B7/E7
+@tonalite=A
+
+----------------------------------------
+[intro] D A7 D G Em A7 D E7 A7 D E7 B7/E7
+
+D                          A7  D
+ Sans être tout à fait un imbécile fini,
+G                                 Em
+ Je n'ai rien du penseur, du phénix, du génie.
+A7                                             D
+ Mais je n'suis pas le mauvais bougre et j'ai bon coeur,
+E7     A7         D   E7
+ Et ça compense à la rigueur.
+
+
+          E7         A
+ Quand les cons sont braves,
+                A
+ Comme moi, Comme toi, Comme nous, Comme vous,
+                  E7
+ Ce n'est pas très grave.
+                        E7
+ Qu'ils commettent, Se permettent, Des bêtises, Des sottises,
+            D                         B7E7
+ Qu'ils déraisonnent, Ils n'emmerdent personne.
+
+
+                 A
+ Par malheur sur terre,
+                    A
+ La plus part, Des tocards, Sont des gens, Très méchants,
+               E7
+ Des crétins sectaires.
+                    E7
+ Ils s'agitent, Ils s'excitent, Ils s'emploient, Ils déploient,
+               D
+ Leur zèle à la ronde,
+                    B7E7AA7
+ Ils emmerdent tout l'mo-nde.
+
+
+D                             A7D
+ Si le sieur X était un lampiste ordinaire,
+G                                Em
+ Il vivrait sans histoires avec ses congénères.
+A7                                    D
+ Mais hélas ! Il est chef de parti, l'animal :
+E7       A7            D E7
+ Quand il débloque, ça fait mal !
+
+
+          E7         A
+ Quand les cons sont braves,
+                A
+ Comme moi, Comme toi, Comme nous, Comme vous,
+                  E7
+ Ce n'est pas très grave.
+                A7
+ Qu'ils commettent, Se permettent, Des bêtises, Des sottises,
+            D                         B7E7
+ Qu'ils déraisonnent, Ils n'emmerdent personne.
+ 
+ 
+                 A
+ Par malheur sur terre,
+                A
+La plus part, Des tocards, Sont des gens, Très méchants,
+               E7
+ Des crétins sectaires.
+                        E7
+ Ils s'agitent, Ils s'excitent, Ils s'emploient, Ils déploient,
+               D
+ Leur zèle à la ronde,
+                    B7E7AA7
+ Ils emmerdent tout l'mo-nde.
+
+
+D                         A7     D
+ Si le sieur Z était un jobastre sans grade,
+G                               Em
+ Il laisserait en paix ses pauvres camarades.
+A7                                    D
+ Mais il est général, va-t-en-guerre, matamore.
+E7           A7                D   E7
+ Dès qu'il s'en mêle, on compte les morts.
+
+
+          E7         A
+ Quand les cons sont braves,
+                A
+ Comme moi, Comme toi, Comme nous, Comme vous,
+                  E7
+ Ce n'est pas très grave.
+                    E7
+ Qu'ils commettent, Se permettent, Des bêtises, Des sottises,
+            D                         B7E7
+ Qu'ils déraisonnent, Ils n'emmerdent personne.
+ 
+ 
+                 A
+ Par malheur sur terre,
+                        A
+ La plus part, Des tocards, Sont des gens, Très méchants,
+               E7
+ Des crétins sectaires.
+                 E7
+ Ils s'agitent, Ils s'excitent, Ils s'emploient, Ils déploient,
+               D
+ Leur zèle à la ronde,
+                    B7E7AA7
+ Ils emmerdent tout l'mo-nde.
+
+
+D                               A7     D
+ Mon Dieu, pardonnez-moi si mon propos vous fâche,
+G                                Em
+ En mettant les connards dedans des peaux de vaches,
+A7                                           D
+ En mélangeant les genres, vous avez fait d'la terre,
+E7             A7      D  E7
+ Ce qu'elle est : une pétaudière !
+
+
+
+          E7         A
+ Quand les cons sont braves,
+             A
+ Comme moi, Comme toi, Comme nous, Comme vous,
+                  E7
+ Ce n'est pas très grave.
+             E7
+ Qu'ils commettent, Se permettent, Des bêtises, Des sottises,
+            D                         B7E7
+ Qu'ils déraisonnent, Ils n'emmerdent personne.
+ 
+ 
+                 A
+ Par malheur sur terre,
+                 A
+ La plus part, Des tocards, Sont des gens, Très méchants,
+               E7
+ Des crétins sectaires.
+                 E7
+ Ils s'agitent, Ils s'excitent, Ils s'emploient, Ils déploient,
+               D
+ Leur zèle à la ronde,
+                    B7E7AA7
+ Ils emmerdent tout l'mo-nde.
+
+
+E7 A
