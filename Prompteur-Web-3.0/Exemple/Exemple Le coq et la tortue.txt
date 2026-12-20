@@ -1,0 +1,115 @@
+@titre=LE COQ ET LA TORTUE
+@artiste=Exemple du Prompteur
+@vitesse=45
+@taille=30
+@alterner=oui
+@alignement=gauche
+@couleur1=Orange
+@couleur2=Jaune
+@theme=Blanc sur noir
+@police=chasse fixe
+@tempo=100
+@rythme=4/4 |BBHBH|
+@accords=D, G, Em, A7, E7, A, B7
+
+----------------------------------------
+[intro-arpège] D[4,3,2,1] A7[5,3,2,1] D[4,3,2,1] G[6,4,3,2] Em[6,4,3,2] A7[5,3,2,1] D[4,3,2,1]
+
+D                          A7  D
+ Un coq, fier de sa crête et de son chant du matin,
+G                                 Em
+ Raillait une tortue qui trottait son chemin :
+A7                                            D
+ « Tu n'arriveras pas avant la fin du jour ! »
+E7     A7         D   E7
+ Elle dit : « Chacun son pas, chacun son tour. »
+
+
+          E7         A
+ Qui va doucement,
+                A
+ Tranquille, sans bruit, sans fracas,
+                  E7
+ Gagne sûrement.
+                        E7
+ Le vantard qui s'agite et qui se croit si fort,
+            D                         B7 E7
+ Finit par s'essouffler : le temps lui donne tort.
+
+
+                 A
+ Dans le pré, sous le chêne,
+                    A
+ Le coq crie, le coq chante, il court, il se démène,
+               E7
+ Mais le soir tombe vite.
+                    E7
+ Il court, il court, il perd son temps,
+               D
+ Quand la tortue arrive
+                    B7 E7
+ Sans hâte, elle y est déjà depuis longtemps.
+
+
+D                          A7  D
+ Le coq part comme un trait, saute haies et fossés,
+G                                 Em
+ Se vante, se rengorge, et se croit déjà passé ;
+A7                                            D
+ Puis, las de tant d'éclat, il s'endort sous un chêne,
+E7     A7         D   E7
+ Pendant que la tortue avance sans peine.
+
+
+          E7         A
+ Qui va doucement,
+                A
+ Tranquille, sans bruit, sans fracas,
+                  E7
+ Gagne sûrement.
+                        E7
+ Le vantard qui s'agite et qui se croit si fort,
+            D                         B7 E7
+ Finit par s'essouffler : le temps lui donne tort.
+
+
+D                          A7  D
+ Quand il ouvre un œil, le soleil est couchant,
+G                                 Em
+ Là-bas, près du ruisseau, la tortue l'attend.
+A7                                            D
+ Il baisse le bec, il rougit sous sa crête,
+E7     A7         D   E7
+ Et dit : « Je m'incline : la victoire est parfaite. »
+
+
+          E7         A
+ Qui va doucement,
+                A
+ Tranquille, sans bruit, sans fracas,
+                  E7
+ Gagne sûrement.
+                        E7
+ Le vantard qui s'agite et qui se croit si fort,
+            D                         B7 E7
+ Finit par s'essouffler : le temps lui donne tort.
+
+
+                 A
+ Dans le pré, sous le chêne,
+                    A
+ Le coq crie, le coq chante, il court, il se démène,
+               E7
+ Mais le soir tombe vite.
+                    E7
+ Il court, il court, il perd son temps,
+               D
+ Quand la tortue arrive
+                    B7 E7
+ Sans hâte, elle y est déjà depuis longtemps.
+
+
+D                     A7
+ « Patience et longueur de temps
+E7                       A
+ Font plus que force ni que rage. »
