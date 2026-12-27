@@ -1,4 +1,4 @@
-PROMPTEUR WEB 4.2 - version HTML / JavaScript (Mac, iPhone, iPad, PC, Android)
+PROMPTEUR WEB 4.4 - version HTML / JavaScript (Mac, iPhone, iPad, PC, Android)
 
 Contenu
   index.html            le Prompteur complet (un seul fichier, il suffit pour l'utiliser)
@@ -6,7 +6,7 @@ Contenu
   test-pedale.html      diagnostic d'une pedale Bluetooth (touches recues par le navigateur)
   sauvegardes.html      copie de secours et restauration non destructive des fichiers de morceaux
   historique.html       historique des versions
-  LICENCE_DejaVu.txt    licence de la police DejaVu (utilisée pour le PDF)
+  LICENCE_DejaVu.txt    licence de la police DejaVu (utilisée à l'écran)
   sw.js, manifest.webmanifest, icon-*.png
                         utilisation hors connexion et icone sur l'ecran d'accueil
 
@@ -18,4 +18,4 @@ Mode hors connexion : ouvrir une fois l'application apres une mise a jour pour i
 Le numero de version s'affiche a cote du titre (ecran d'accueil) et dans A propos.
 Sauvegarde : fichiers .txt, .md et .docx uniquement ; les preferences d'affichage du navigateur n'y sont pas incluses.
 
-Le JavaScript de index.html est volontairement illisible (protection du code). Licence : voir LICENCE.txt.
+Licence : voir LICENCE.txt.
