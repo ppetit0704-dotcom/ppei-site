@@ -211,7 +211,11 @@ footer { text-align: center; color: var(--doux); padding: 1.5rem 1rem 2.5rem; bo
         <li><a href="#preparer-fichiers-word">Fichiers Word</a></li>
       </ol>
     </li>
-    <li><a href="#reglages">Les réglages</a></li>
+    <li><a href="#reglages">Les réglages</a>
+      <ol class="sous">
+        <li><a href="#reglages-accessibilite-visuelle">Accessibilité visuelle (gros caractères à l'écran)</a></li>
+      </ol>
+    </li>
     <li><a href="#entete">Réglages dans le fichier</a>
       <ol class="sous">
         <li><a href="#entete-enregistrer-les-reglages-sans-les-ecrire">Enregistrer les réglages sans les écrire à la main</a></li>
@@ -394,6 +398,7 @@ Le soleil se lève sur la mer</pre>
     <li>Touches : <kbd>N</kbd> morceau suivant, <kbd>P</kbd> précédent, <kbd>L</kbd> liste des morceaux (flèches haut / bas puis Entrée). Sur écran tactile : boutons de la barre de commandes.</li>
     <li>Avant de lancer, la liste <em>Morceau (programme)</em> permet de choisir par lequel commencer.</li>
     <li>Les réglages d'affichage du premier en-tête (taille, thème, couleurs…) servent de valeurs par défaut aux autres morceaux ; titre, accords, durée et tonalité sont propres à chaque morceau.</li>
+    <li>Ce que vous modifiez à l'accueil (titre, capo, tempo, vitesse…) est écrit dans l'en-tête du <strong>morceau choisi</strong> dans la liste ; le voyant passe au rouge tant que le fichier n'est pas enregistré.</li>
   </ul>
 
   <h3 id="preparer-titre-artiste-et-schemas-d-accords">Titre, artiste et schémas d'accords</h3>
@@ -561,7 +566,7 @@ Le soleil se lève sur la mer</pre>
     <li>l'<strong>artiste</strong> et le <strong>titre</strong>, puis un cadre avec le tempo, le capo, le rythme (flèches ↓ ↑), le lien d'origine (cliquable), les accords et la tonalité (« Jouer en » si vous transposez) ;</li>
     <li>les <strong>schémas des accords</strong> de guitare ;</li>
     <li>le texte avec les <strong>accords en gras</strong>, sur <strong>deux colonnes</strong> si les lignes sont assez courtes (sinon une seule colonne). La taille des lettres s'adapte pour qu'aucune ligne ne passe à la ligne suivante : les accords restent au-dessus des bonnes syllabes ;</li>
-    <li>le <strong>PDF gros caractères</strong> garde l'en-tête mais imprime les paroles et les accords sur une seule colonne, en utilisant presque toute la largeur de la page, à la plus grande taille possible. Pratique pour les yeux fatigués ou la lecture à distance.</li>
+    <li>le <strong>PDF gros caractères</strong> garde l'en-tête mais imprime les paroles et les accords sur une seule colonne, en utilisant presque toute la largeur de la page, à la plus grande taille possible. Les lignes de plus de 45 caractères sont coupées, les accords restant au-dessus des paroles. Pratique pour les yeux fatigués ou la lecture à distance.</li>
   </ul>
   <ul>
     <li>Le PDF reprend ce qui s'affiche : les accords sont <strong>transposés</strong> si vous avez choisi une autre tonalité.</li>
@@ -591,6 +596,17 @@ Le soleil se lève sur la mer</pre>
   </table>
   </div>
   <p>Sur <strong>Android</strong> et sur le <strong>web</strong>, vos derniers réglages d'affichage sont conservés d'une utilisation à l'autre (dans le navigateur, pour le web). Sur <strong>PC</strong>, le plus pratique est de <a href="#entete">mémoriser les réglages dans le fichier</a> de chaque morceau.</p>
+
+  <h3 id="reglages-accessibilite-visuelle">Accessibilité visuelle : gros caractères à l'écran (version web 4.4)</h3>
+  <p>Pour les musiciens dont la vue est fragile. Cochez la case <strong>Accessibilité visuelle</strong>, sur l'écran d'accueil, puis réglez la <strong>taille des caractères</strong> qui vous convient (40 au départ, jusqu'à 200).</p>
+  <ul>
+    <li>Les lignes trop longues pour l'écran sont <strong>coupées</strong> : la ligne d'accords et la ligne de paroles sont coupées ensemble, et chaque accord reste au-dessus de sa syllabe.</li>
+    <li>La taille et la case sont <strong>mémorisées sur votre appareil</strong>. Elles remplacent la ligne <code>@taille=</code> du fichier sans la modifier : le même fichier sert à tout le groupe.</li>
+    <li>Le morceau défile <strong>dans le même temps</strong> qu'avec la case décochée, pour rester avec les autres musiciens. Le texte avance donc plus vite à l'écran.</li>
+    <li>La police à chasse fixe et l'alignement à gauche sont utilisés d'office.</li>
+    <li>Avec l'alternance de deux couleurs, les accords prennent toujours la couleur 1 et les paroles la couleur 2.</li>
+  </ul>
+  <p><strong>Conseil :</strong> essayez un morceau entier avant de jouer en groupe. Le thème « Jaune sur noir » peut aussi aider. Pour une partition sur papier, voyez le <a href="#preparer-impression-pdf">PDF gros caractères</a>.</p>
 </section>
 
 <!-- ============================================================ -->
