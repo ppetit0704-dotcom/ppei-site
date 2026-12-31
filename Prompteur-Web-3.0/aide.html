@@ -227,6 +227,8 @@ footer { text-align: center; color: var(--doux); padding: 1.5rem 1rem 2.5rem; bo
         <li><a href="#lecture-sur-android-toucher">Sur Android (toucher)</a></li>
         <li><a href="#lecture-sur-mac-pc-ou-iphone-version-web">Sur Mac, PC ou iPhone (version web)</a></li>
         <li><a href="#lecture-mode-entrainement">Mode entraînement : les schémas d'accords</a></li>
+        <li><a href="#lecture-chronometre">Chronomètre et durée du concert</a></li>
+        <li><a href="#lecture-preparer-un-concert">Préparer un concert</a></li>
       </ol>
     </li>
     <li><a href="#pedale">Pédale Bluetooth</a>
@@ -638,6 +640,7 @@ Je pense encore à toi</pre>
       <tr><td><code>@titre=</code><br><code>@artiste=</code></td><td>Titre et artiste affichés en gros avant le texte</td><td><code>@titre=Hôtel California</code></td></tr>
       <tr><td><code>@capo=</code></td><td>Case où le capodastre est posé (1 à 12) ; les accords restent ceux que l'on joue, le son est plus aigu. Affiché avec « sonne en … »</td><td><code>@capo=2</code></td></tr>
       <tr><td><code>@tempo=</code></td><td>Tempo en battements par minute (20 à 300), affiché avant le texte et dans le PDF</td><td><code>@tempo=96</code></td></tr>
+      <tr><td><code>@temps=</code></td><td>Temps mesuré du morceau (minutes:secondes), rempli à la fin de la lecture ; n'agit pas sur la vitesse</td><td><code>@temps=3:25</code></td></tr>
       <tr><td><code>@rythme=</code></td><td>Signature rythmique et sens du gratté, affichés avant le texte (B = bas, H = haut, - = silence, x = étouffé)</td><td><code>@rythme=4/4 |BBHB| |BHHB|</code></td></tr>
       <tr><td><code>[intro]</code></td><td>Ligne d'accords de l'intro (dans le texte, pas dans l'en-tête) ; jouée avec le bouton ♫ ou la touche J</td><td><code>[intro] Am F C G</code></td></tr>
       <tr><td><code>[intro-arpège]</code></td><td>Intro en arpège (dans le texte) : accords suivis des numéros de cordes à jouer ; même bouton ♫ / touche J</td><td><code>[intro-arpège] Bm[4,2,3,1] F#7[5,3,4,2]</code></td></tr>
@@ -739,6 +742,26 @@ Je pense encore à toi</pre>
     <li>Le choix de l'interrupteur est mémorisé sur l'appareil, mais n'est pas écrit dans le fichier du morceau.</li>
   </ul>
 
+
+  <h3 id="lecture-chronometre">Chronomètre et durée du concert (version web 4.5)</h3>
+  <p>Le bandeau en haut de l'écran affiche le temps de défilement, le titre et le rythme du morceau (version 5.0). Le chronomètre s'arrête à la pause et repart de zéro avec le retour au début. Un temps déjà consigné est rappelé après la barre : <code>⏱ 1:10 / 3:25</code>.</p>
+  <ul>
+    <li>Quand le texte arrive à la fin, le temps est <strong>consigné</strong> dans la ligne <code>@temps=3:25</code> et le voyant passe au rouge. Pour le garder, enregistrez (<strong>✎ Éditer le texte</strong>, puis <strong>Enregistrer</strong>).</li>
+    <li>Ce temps est une simple information : il <strong>ne change pas la vitesse</strong>, contrairement à la durée totale (<code>@duree=</code>).</li>
+    <li>Rien n'est consigné si vous quittez avant la fin, ou si vous avez avancé à la main avant de démarrer. Avancer à la molette ou au doigt en cours de route raccourcit le temps : relancez depuis le début pour une mesure exacte.</li>
+    <li>Le temps peut être corrigé ou effacé dans la case <strong>Temps mesuré</strong> de l'accueil.</li>
+    <li>Pour un <strong>programme</strong>, l'accueil affiche la durée totale : les temps de chaque morceau (à défaut sa durée totale) et l'<strong>intervalle entre morceaux</strong> (30 secondes au départ, réglable). Les morceaux sans temps sont signalés.</li>
+    <li>Une intro écoutée avant de lancer le texte n'est pas comptée.</li>
+  </ul>
+
+  <h3 id="lecture-preparer-un-concert">Préparer un concert (version web 5.0)</h3>
+  <p>Sur l'écran d'accueil, le bouton <strong>Préparer un concert</strong> réunit plusieurs fichiers en un seul programme.</p>
+  <ul>
+    <li><strong>Ajouter des morceaux…</strong> : choisissez un ou plusieurs fichiers <code>.txt</code> ou <code>.docx</code>. Les flèches changent l'ordre, la croix retire un morceau (le fichier d'origine n'est pas touché).</li>
+    <li><strong>Générer et enregistrer le fichier concert</strong> : le fichier est enregistré et ouvert, prêt à jouer. Chaque morceau y reçoit un en-tête complet ; sans titre, il prend le nom du fichier.</li>
+    <li><strong>Ouvrir un concert existant…</strong> : pour changer l'ordre ou ajouter un morceau en gardant les temps et les réglages du concert. Un programme déjà ouvert est repris d'office.</li>
+    <li>Le concert est une <strong>copie</strong> : un temps mesuré pendant le concert reste dans le fichier concert, pas dans le fichier d'origine.</li>
+  </ul>
 </section>
 
 <section id="pedale">
@@ -869,7 +892,7 @@ Je pense encore à toi</pre>
   <div class="carte" style="display:flex; gap:1.2rem; align-items:center; flex-wrap:wrap">
     <img data-logo src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt="" width="96" height="96">
     <div>
-      <p style="margin-top:0"><strong>Prompteur</strong> – version web 4.4.2 (la version à jour) ; versions PC 2.7 et Android 2.7.0 (figées)</p>
+      <p style="margin-top:0"><strong>Prompteur</strong> – version web 5.0 (la version à jour) ; versions PC 2.7 et Android 2.7.0 (figées)</p>
       <p>© 2026 Philippe PETIT. Programme libre et gratuit, créé pour améliorer le quotidien des musiciens, y compris ceux dont la vue est fragile, et partagé sans contrepartie.</p>
       <p style="margin-bottom:0">© 2026 Philippe PETIT – tous droits réservés. Usage gratuit ; copie, modification ou redistribution du code interdites sans accord de l'auteur. Développé en Python (version PC : tkinter ; version Android : Flet) et en HTML / JavaScript (version web). Police intégrée : <em>DejaVu Sans Mono</em>, sous licence libre (le fichier <code>LICENCE_DejaVu.txt</code> accompagne le programme).</p>
     </div>
