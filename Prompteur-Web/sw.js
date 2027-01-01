@@ -1,5 +1,5 @@
 /*
- * Prompteur Web — service worker 5.0
+ * Prompteur Web — service worker 5.0.3
  * Cache limité aux ressources de cette application et à son dossier de publication.
  */
 /*
@@ -18,7 +18,7 @@
 // Préfixe propre au Prompteur : il évite d'effacer les caches des autres
 // applications publiées sur le même domaine github.io.
 const CACHE_PREFIX = "prompteur-web-";
-const CACHE_NAME = `${CACHE_PREFIX}5.0`;
+const CACHE_NAME = `${CACHE_PREFIX}5.0.3`;
 // Fichiers enregistrés dès l'installation. Tout nouveau fichier nécessaire hors
 // ligne doit être ajouté ici. Attention : si UN SEUL fichier de la liste est
 // introuvable, toute l'installation échoue.

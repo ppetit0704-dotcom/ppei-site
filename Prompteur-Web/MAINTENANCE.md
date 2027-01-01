@@ -1,6 +1,6 @@
 # Prompteur Web — guide de maintenance
 
-Version 5.0. À lire avant de modifier le code.
+Version 5.0.3. À lire avant de modifier le code.
 
 ## 1. Les fichiers
 

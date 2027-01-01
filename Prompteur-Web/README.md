@@ -33,7 +33,8 @@ Philippe PETIT — ppetit0704@gmail.com
 ## Licence
 
 © 2026 Philippe PETIT — Tous droits réservés.
-Utilisation gratuite, personnelle ou entre musiciens ; le partage du lien est autorisé.
+Gratuit pour tous, apprentis, amateurs et professionnels ; le partage du lien est autorisé.
+**Il est interdit de vendre le Prompteur ou de le faire payer.**
 La copie, la modification ou la redistribution du code sont interdites sans accord écrit
 (voir [LICENCE.txt](LICENCE.txt)).
 La police DejaVu Sans Mono conserve sa [propre licence](LICENCE_DejaVu.txt).
