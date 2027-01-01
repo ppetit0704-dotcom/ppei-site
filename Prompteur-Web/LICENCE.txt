@@ -1,4 +1,4 @@
-PROMPTEUR (version web) - (c) 2026 Philippe PETIT - Tous droits reserves.
+PROMPTEUR (version web) - (c) 2026-2027 Philippe PETIT - Tous droits reserves.
 
 GRATUIT POUR TOUS, ET POUR TOUJOURS GRATUIT
 Chacun peut utiliser le Prompteur gratuitement : apprentis, amateurs et professionnels,

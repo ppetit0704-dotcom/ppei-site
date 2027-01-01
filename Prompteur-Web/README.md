@@ -32,7 +32,7 @@ Philippe PETIT — ppetit0704@gmail.com
 
 ## Licence
 
-© 2026 Philippe PETIT — Tous droits réservés.
+© 2026-2027 Philippe PETIT — Tous droits réservés.
 Gratuit pour tous, apprentis, amateurs et professionnels ; le partage du lien est autorisé.
 **Il est interdit de vendre le Prompteur ou de le faire payer.**
 La copie, la modification ou la redistribution du code sont interdites sans accord écrit
